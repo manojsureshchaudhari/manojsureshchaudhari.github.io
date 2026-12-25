@@ -1,0 +1,2864 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Advanced syllabus for Software Engineering Methodologies, Modeling Frameworks, and Modern Architectural Design.">
+<title>Software Engineering Methodologies, Modeling Frameworks, and Modern Architectural Design</title>
+<style>
+:root{--ink:#1d2938;--muted:#607083;--line:#dce4ed;--paper:#fff;--page:#f2f5f9;--blue:#245b9b;--blue-soft:#edf4ff;--teal-soft:#eaf6f2;--shadow:0 8px 28px rgba(25,44,66,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.68 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.hero{background:linear-gradient(130deg,#142b48,#24558a 64%,#367d89);color:#fff;padding:54px 24px 40px}.hero-inner{max-width:1120px;margin:auto}.kicker{font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;opacity:.82}.hero h1{max-width:950px;font-size:clamp(30px,5vw,48px);line-height:1.12;letter-spacing:-.035em;margin:12px 0 16px}.hero p{max-width:850px;color:#e6eef7;margin:0;font-size:17px}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}.chips span{border:1px solid #ffffff55;background:#ffffff18;border-radius:999px;padding:6px 12px;font-size:13px}
+.layout{max-width:1280px;margin:28px auto;padding:0 22px;display:grid;grid-template-columns:270px minmax(0,1fr);gap:24px;align-items:start}.toc{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow)}.toc h2{font-size:17px;margin:0 0 10px}.toc ol{list-style:none;padding:0;margin:0}.toc li{margin:5px 0;line-height:1.35}.toc a{display:block;padding:5px 7px;border-radius:7px;color:#35465a;font-size:13px}.toc a:hover{background:var(--blue-soft);text-decoration:none}.toc .sub{padding-left:10px}
+.content{min-width:0;padding:clamp(22px,4vw,48px);background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.content h1{font-size:30px;line-height:1.2;margin:12px 0}.content h2{margin:52px 0 18px;padding-bottom:10px;border-bottom:2px solid #e6ecf2;font-size:26px;line-height:1.25;letter-spacing:-.02em;scroll-margin-top:18px}.content h2:first-of-type{margin-top:30px}.content h3{margin:32px 0 12px;font-size:21px;line-height:1.3;color:#24486e;scroll-margin-top:18px}.content h4{margin:24px 0 8px;font-size:17px;color:#30435a}.content p{margin:12px 0}.content li{margin:5px 0}.content ul,.content ol{padding-left:25px}.content blockquote{margin:18px 0;padding:14px 18px;border-left:4px solid #5f8fc8;background:var(--blue-soft);border-radius:0 9px 9px 0;color:#304963}.content table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:14px;line-height:1.5}.content th{text-align:left;background:#edf2f7;color:#26384d;font-weight:750}.content th,.content td{padding:10px 12px;border:1px solid var(--line);vertical-align:top}.content tr:nth-child(even) td{background:#fafbfd}.content code{padding:2px 5px;border-radius:5px;background:#eef2f7;color:#26384e;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.91em}.content hr{margin:36px 0;border:0;border-top:1px solid var(--line)}.content strong{color:#1d2e43}.content a{overflow-wrap:anywhere}.footer{max-width:1280px;margin:0 auto 36px;padding:0 22px;color:var(--muted);font-size:12px;text-align:center}.toplink{position:fixed;right:22px;bottom:22px;background:#1e4f86;color:white;border-radius:999px;padding:10px 14px;box-shadow:var(--shadow);font-size:13px}
+@media(max-width:920px){.layout{grid-template-columns:1fr}.toc{position:static;max-height:none}.toc ol{columns:2;column-gap:22px}}@media(max-width:620px){.hero{padding:38px 18px 30px}.layout{padding:0 12px;margin:14px auto}.content{padding:20px 16px}.content h2{font-size:22px;margin-top:38px}.toc ol{columns:1}.content table{display:block;overflow-x:auto}.toplink{right:12px;bottom:12px}}
+@media print{@page{size:A4;margin:15mm 13mm}body{background:#fff;font-size:10.5pt}.hero{background:#fff!important;color:#111;padding:0 0 18px;border-bottom:2px solid #222}.hero p,.kicker{color:#333;opacity:1}.chips span{border-color:#999;background:#fff;color:#222}.layout{display:block;max-width:none;margin:0;padding:0}.toc{position:static;max-height:none;box-shadow:none;margin:18px 0;break-after:page}.toc a{color:#111}.content{border:0;box-shadow:none;padding:0}.content h2,.content h3,.content h4{break-after:avoid}.content table,.content blockquote{break-inside:avoid}.toplink,.footer{display:none}a{color:#111;text-decoration:underline}}
+</style></head><body>
+<header class="hero" id="top"><div class="hero-inner"><div class="kicker">Advanced architecture curriculum</div><h1>Software Engineering Methodologies, Modeling Frameworks, and Modern Architectural Design</h1><p>A comprehensive, progressive syllabus for senior engineers and architects: from OOAD and UML through iterative methodologies, DDD, C4, TOGAF, Zachman and SysML.</p><div class="chips"><span>180 learning hours</span><span>6 progressive modules</span><span>1 integrated capstone</span><span>Principal / Chief Architect level</span></div></div></header>
+<div class="layout"><nav class="toc"><h2>Contents</h2><ol><li class="main"><a href="#advanced-course-syllabus">Advanced Course Syllabus</a></li><li class="main"><a href="#software-engineering-methodologies-modeling-frameworks-and-modern-architectural-design">Software Engineering Methodologies, Modeling Frameworks, and Modern Architectural Design</a></li><li class="sub"><a href="#1-course-purpose">1. Course purpose</a></li><li class="sub"><a href="#2-running-case-study-enterprise-multi-vendor-e-commerce-and-logistics-platform">2. Running case study: Enterprise Multi-Vendor E-Commerce and Logistics Platform</a></li><li class="sub"><a href="#module-1-foundations-of-software-modeling-and-object-oriented-paradigms">Module 1 — Foundations of Software Modeling and Object-Oriented Paradigms</a></li><li class="sub"><a href="#module-2-classic-and-full-lifecycle-process-methodologies">Module 2 — Classic and Full-Lifecycle Process Methodologies</a></li><li class="sub"><a href="#module-3-specialized-object-and-model-driven-design-methods">Module 3 — Specialized Object and Model-Driven Design Methods</a></li><li class="sub"><a href="#module-4-modern-architectural-modeling-equivalents">Module 4 — Modern Architectural Modeling Equivalents</a></li><li class="sub"><a href="#module-5-enterprise-and-systems-level-architecture-frameworks">Module 5 — Enterprise and Systems-Level Architecture Frameworks</a></li><li class="sub"><a href="#module-6-comparative-synthesis-and-framework-selection">Module 6 — Comparative Synthesis and Framework Selection</a></li><li class="sub"><a href="#3-integrated-methodology-how-to-combine-the-frameworks">3. Integrated methodology: How to combine the frameworks</a></li><li class="sub"><a href="#4-unified-capstone-project">4. Unified capstone project</a></li><li class="sub"><a href="#5-course-schedule-and-estimated-hours">5. Course schedule and estimated hours</a></li><li class="sub"><a href="#6-evaluation-and-assessment-structure">6. Evaluation and assessment structure</a></li><li class="sub"><a href="#7-reference-books-standards-and-learning-resources">7. Reference books, standards and learning resources</a></li><li class="sub"><a href="#8-final-mastery-map">8. Final mastery map</a></li><li class="sub"><a href="#9-what-mastery-should-look-like">9. What mastery should look like</a></li></ol></nav><main class="content"><h1 id="advanced-course-syllabus">Advanced Course Syllabus</h1>
+<h1 id="software-engineering-methodologies-modeling-frameworks-and-modern-architectural-design">Software Engineering Methodologies, Modeling Frameworks, and Modern Architectural Design</h1>
+<blockquote>
+<p><strong>Advanced / Postgraduate / Principal Engineer Level</strong><br />
+<strong>Target audience:</strong> Senior Software Engineers, Technical Leads, Software Architects, Principal Engineers, Enterprise Architects, Engineering Managers and postgraduate students.<br />
+<strong>Recommended duration:</strong> 180 hours — 100 hours instructor-led learning and guided workshops; 80 hours independent study, modeling assignments and capstone preparation.<br />
+<strong>Running case study:</strong> Enterprise Multi-Vendor E-Commerce and Logistics Platform.<br />
+<strong>Course orientation:</strong> Architecture reasoning, modeling discipline, methodology selection, design traceability and enterprise-scale implementation.</p>
+</blockquote>
+<h2 id="1-course-purpose">1. Course purpose</h2>
+<p>This advanced course examines how software engineering has evolved from structured systems analysis to object-oriented modeling, iterative development, model-driven engineering, domain-driven design, modern software architecture and enterprise architecture.</p>
+<p>It is not a programming course. The emphasis is on how experienced engineers and architects:</p>
+<ul>
+<li>Translate business problems into software and enterprise models.</li>
+<li>Select an appropriate methodology for a system's complexity, delivery constraints and organizational context.</li>
+<li>Model system structure, behavior, workflows, responsibilities and architectural boundaries.</li>
+<li>Preserve traceability from business requirements to architecture, design and implementation.</li>
+<li>Communicate architecture to business stakeholders, engineering teams and enterprise governance bodies.</li>
+<li>Balance formal modeling with iterative delivery and maintainable engineering documentation.</li>
+</ul>
+<h3 id="learning-outcomes">Learning outcomes</h3>
+<p>By the end of this course, learners should be able to:</p>
+<ol>
+<li><strong>Analyze</strong> business, functional and non-functional requirements using multiple modeling approaches.</li>
+<li><strong>Model</strong> system structure, behavior, interactions, data and state using UML, C4, DDD and SysML.</li>
+<li><strong>Contrast</strong> structured, object-oriented, iterative, feature-driven and model-driven development methodologies.</li>
+<li><strong>Architect</strong> enterprise software solutions using appropriate architectural methods and frameworks.</li>
+<li><strong>Evaluate</strong> the suitability and limitations of TOGAF, Zachman, RUP, ICONIX, FDD and modern modeling approaches.</li>
+<li><strong>Produce</strong> architecture artifacts that maintain traceability across requirements, design, implementation and deployment.</li>
+<li><strong>Justify</strong> architecture decisions using quality attributes, constraints, risks and business value.</li>
+<li><strong>Integrate</strong> multiple methodologies into a coherent software engineering lifecycle.</li>
+</ol>
+<hr />
+<h2 id="2-running-case-study-enterprise-multi-vendor-e-commerce-and-logistics-platform">2. Running case study: Enterprise Multi-Vendor E-Commerce and Logistics Platform</h2>
+<p>All six modules use the same hypothetical enterprise platform. This provides a way to compare how different methodologies describe the same business problem.</p>
+<h3 id="business-scenario">Business scenario</h3>
+<p>An enterprise wants to build a scalable digital marketplace connecting customers, sellers, payment providers, warehouses and delivery partners.</p>
+<table>
+<thead>
+<tr>
+  <th>Business capability</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Customer management</td>
+  <td>Registration, authentication, profiles and addresses</td>
+</tr>
+<tr>
+  <td>Seller management</td>
+  <td>Seller onboarding, verification and catalog ownership</td>
+</tr>
+<tr>
+  <td>Product catalog</td>
+  <td>Product information, pricing, categories and availability</td>
+</tr>
+<tr>
+  <td>Inventory management</td>
+  <td>Inventory reservation, stock adjustment and warehouse allocation</td>
+</tr>
+<tr>
+  <td>Order management</td>
+  <td>Cart, checkout, order creation, order modification and cancellation</td>
+</tr>
+<tr>
+  <td>Pricing and promotions</td>
+  <td>Discounts, coupons, seller pricing and dynamic offers</td>
+</tr>
+<tr>
+  <td>Payment management</td>
+  <td>Payment authorization, capture, settlement and refunds</td>
+</tr>
+<tr>
+  <td>Logistics management</td>
+  <td>Carrier integration, shipment allocation and tracking</td>
+</tr>
+<tr>
+  <td>Returns and refunds</td>
+  <td>Return authorization, inspection and refund processing</td>
+</tr>
+<tr>
+  <td>Notifications</td>
+  <td>Email, SMS, push notifications and event-driven alerts</td>
+</tr>
+<tr>
+  <td>Reporting and analytics</td>
+  <td>Revenue, sales, inventory and operational reporting</td>
+</tr>
+</tbody>
+</table>
+<h3 id="stakeholders-and-actors">Stakeholders and actors</h3>
+<ul>
+<li>Customer</li>
+<li>Seller</li>
+<li>Marketplace administrator</li>
+<li>Warehouse operator</li>
+<li>Logistics partner</li>
+<li>Payment gateway</li>
+<li>Customer support representative</li>
+<li>Finance and compliance teams</li>
+<li>Platform operations team</li>
+<li>Enterprise architecture and security teams</li>
+</ul>
+<h3 id="architectural-challenges">Architectural challenges</h3>
+<ul>
+<li>Concurrent inventory reservations and overselling prevention.</li>
+<li>Distributed order, payment and shipment transactions.</li>
+<li>Idempotency and recovery from duplicate requests.</li>
+<li>Seller and customer data isolation.</li>
+<li>Operational availability and fault tolerance.</li>
+<li>External partner integration.</li>
+<li>Audit trails and traceability.</li>
+<li>Data consistency between transactional systems and analytical platforms.</li>
+<li>Scalability, observability and deployment governance.</li>
+</ul>
+<hr />
+<h2 id="module-1-foundations-of-software-modeling-and-object-oriented-paradigms">Module 1 — Foundations of Software Modeling and Object-Oriented Paradigms</h2>
+<p><strong>Suggested instruction:</strong> 16 hours | <strong>Independent study:</strong> 10 hours</p>
+<h3 id="1-1-module-overview">1.1 Module overview</h3>
+<p>Establish a rigorous understanding of software analysis, design and architecture, including how object-oriented paradigms evolved and how modeling provides a bridge between business requirements and implementation. This module creates the conceptual foundation for all the process methodologies and architectural frameworks covered later.</p>
+<h4>Learning objectives</h4>
+<p>Learners will be able to:</p>
+<ul>
+<li>Analyze the distinction between business analysis, system analysis, software design and architecture.</li>
+<li>Model domain concepts using object-oriented analysis and design.</li>
+<li>Apply abstraction, encapsulation, polymorphism and composition to domain modeling.</li>
+<li>Construct and interpret essential UML diagrams.</li>
+<li>Evaluate when UML diagrams provide value and when they create unnecessary documentation.</li>
+<li>Explain the role of unified architecture views in business and IT alignment.</li>
+</ul>
+<h3 id="1-2-detailed-topic-breakdown">1.2 Detailed topic breakdown</h3>
+<h4>A. Software engineering and modeling foundations</h4>
+<table>
+<thead>
+<tr>
+  <th>Topic</th>
+  <th>Detailed coverage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Software engineering lifecycle</td>
+  <td>Requirements, analysis, design, implementation, testing, deployment and maintenance</td>
+</tr>
+<tr>
+  <td>Business analysis</td>
+  <td>Business goals, stakeholders, capabilities, business processes and constraints</td>
+</tr>
+<tr>
+  <td>System analysis</td>
+  <td>Functional requirements, domain concepts, system boundaries and information flows</td>
+</tr>
+<tr>
+  <td>Software design</td>
+  <td>Object responsibilities, interfaces, classes, components, algorithms and interactions</td>
+</tr>
+<tr>
+  <td>Software architecture</td>
+  <td>Architectural drivers, system decomposition, quality attributes and technical decisions</td>
+</tr>
+<tr>
+  <td>Model abstraction</td>
+  <td>Conceptual, logical and physical models</td>
+</tr>
+<tr>
+  <td>Model completeness</td>
+  <td>Consistency, correctness, traceability, validation and model evolution</td>
+</tr>
+<tr>
+  <td>Functional modeling</td>
+  <td>Business operations, workflows and system behavior</td>
+</tr>
+<tr>
+  <td>Non-functional modeling</td>
+  <td>Availability, security, performance, scalability and maintainability</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Critical distinction</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Dimension</th>
+  <th>Analysis</th>
+  <th>Design</th>
+  <th>Architecture</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Main concern</td>
+  <td>What problem exists?</td>
+  <td>How should the solution work?</td>
+  <td>What are the major structural and strategic decisions?</td>
+</tr>
+<tr>
+  <td>Focus</td>
+  <td>Requirements and domain</td>
+  <td>Responsibilities and collaborations</td>
+  <td>System-wide</td>
+</tr>
+<tr>
+  <td>Abstraction</td>
+  <td>Business and logical</td>
+  <td>Logical and technical</td>
+  <td>System-wide</td>
+</tr>
+<tr>
+  <td>Deliverable</td>
+  <td>Requirements model</td>
+  <td>Design model</td>
+  <td>Architecture model</td>
+</tr>
+<tr>
+  <td>Primary audience</td>
+  <td>Business and engineering</td>
+  <td>Development teams</td>
+  <td>Stakeholders and technical leadership</td>
+</tr>
+</tbody>
+</table>
+<h4>B. OOAD — Object-Oriented Analysis and Design</h4>
+<p>Core concepts:</p>
+<ol>
+<li>Object and class identification.</li>
+<li>Abstraction and classification.</li>
+<li>Encapsulation and information hiding.</li>
+<li>Inheritance and polymorphism.</li>
+<li>Composition over inheritance.</li>
+<li>Association, aggregation and composition.</li>
+<li>Object identity and lifecycle.</li>
+<li>Attributes, operations and invariants.</li>
+<li>Relationships and multiplicities.</li>
+<li>Object collaboration and message passing.</li>
+</ol>
+<p><strong>Advanced design concepts</strong></p>
+<ul>
+<li>Domain object versus implementation object.</li>
+<li>Entity versus value-oriented modeling.</li>
+<li>Behavioral versus data-centric design.</li>
+<li>Cohesion and coupling.</li>
+<li>Interface segregation and dependency inversion.</li>
+<li>Object lifecycle and state transitions.</li>
+<li>Model-to-code mapping.</li>
+<li>Domain invariants and business rule enforcement.</li>
+</ul>
+<p><strong>Practical example</strong></p>
+<p>For the e-commerce platform:</p>
+<ul>
+<li><code>Customer</code> represents a customer identity.</li>
+<li><code>Order</code> represents a purchase commitment.</li>
+<li><code>OrderLine</code> represents an individual purchased item.</li>
+<li><code>Payment</code> represents payment processing and status.</li>
+<li><code>Shipment</code> represents the physical delivery process.</li>
+</ul>
+<p>The exercise should explore which objects own the rules, which expose behavior, and which relationships represent genuine business concepts.</p>
+<h4>C. OOMD — Object-Oriented Modeling and Design</h4>
+<p>OOMD is covered as a modeling-and-design practice that uses object-oriented principles to represent a problem domain and its solution.</p>
+<p>Topics:</p>
+<ul>
+<li>Domain object discovery.</li>
+<li>Class identification and classification.</li>
+<li>Static versus dynamic models.</li>
+<li>Object state and behavioral transitions.</li>
+<li>Relationships and constraints.</li>
+<li>Interaction modeling.</li>
+<li>Object responsibility allocation.</li>
+<li>Translation from conceptual models to implementation structures.</li>
+</ul>
+<p><strong>OOAD and OOMD relationship</strong></p>
+<table>
+<thead>
+<tr>
+  <th>OOAD</th>
+  <th>OOMD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Emphasizes the analysis-to-design lifecycle</td>
+  <td>Emphasizes object-oriented models and design representations</td>
+</tr>
+<tr>
+  <td>Begins with domain understanding and requirements</td>
+  <td>Focuses on identifying and refining modeled objects</td>
+</tr>
+<tr>
+  <td>Translates requirements into object-oriented solutions</td>
+  <td>Refines object structure, state, behavior and relationships</td>
+</tr>
+<tr>
+  <td>Commonly associated with use cases and domain analysis</td>
+  <td>Commonly associated with class and interaction models</td>
+</tr>
+</tbody>
+</table>
+<p>The distinction is pedagogical rather than a universal standard: terminology varies across textbooks and organizations.</p>
+<h4>D. UML — Unified Modeling Language</h4>
+<p>UML is the core visual modeling language for this course. Study the OMG UML specification and its formal notation, rather than treating UML as a collection of informal drawing conventions.</p>
+<p><strong>Structural diagrams</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Diagram</th>
+  <th>Purpose</th>
+  <th>Case study application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Class Diagram</td>
+  <td>Classes, attributes, methods and relationships</td>
+  <td>Customer, Product, Order and Payment</td>
+</tr>
+<tr>
+  <td>Object Diagram</td>
+  <td>Snapshot of object instances</td>
+  <td>Example order with two order lines</td>
+</tr>
+<tr>
+  <td>Component Diagram</td>
+  <td>Component organization and interfaces</td>
+  <td>Order and payment subsystems</td>
+</tr>
+<tr>
+  <td>Deployment Diagram</td>
+  <td>Runtime infrastructure and deployment nodes</td>
+  <td>Marketplace application deployment</td>
+</tr>
+<tr>
+  <td>Package Diagram</td>
+  <td>Logical organization and dependencies</td>
+  <td>Domain packages and modules</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Behavioral diagrams</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Diagram</th>
+  <th>Purpose</th>
+  <th>Case study application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Use Case Diagram</td>
+  <td>Actor-system interactions</td>
+  <td>Customer checkout</td>
+</tr>
+<tr>
+  <td>Sequence Diagram</td>
+  <td>Ordered message exchanges</td>
+  <td>Order creation and payment authorization</td>
+</tr>
+<tr>
+  <td>Activity Diagram</td>
+  <td>Workflow and control flow</td>
+  <td>Return and refund process</td>
+</tr>
+<tr>
+  <td>State Machine Diagram</td>
+  <td>Object states and transitions</td>
+  <td>Order lifecycle</td>
+</tr>
+<tr>
+  <td>Communication Diagram</td>
+  <td>Collaborating objects and messages</td>
+  <td>Seller order processing</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Advanced UML modeling</strong></p>
+<ul>
+<li>Stereotypes and profiles.</li>
+<li>Constraints and invariants.</li>
+<li>Multiplicity and navigability.</li>
+<li>Guards and state transitions.</li>
+<li>Interfaces and realization relationships.</li>
+<li>Dependency and composition semantics.</li>
+<li>Diagram consistency and model validation.</li>
+<li>UML versus informal box-and-arrow diagrams.</li>
+</ul>
+<p><strong>Diagram selection discipline</strong></p>
+<p>Not every system requires all fourteen UML diagram types. Select diagrams based on the stakeholder question and decision being communicated.</p>
+<ul>
+<li>Use a sequence diagram when message ordering matters.</li>
+<li>Use a state machine when lifecycle transitions and guards are important.</li>
+<li>Use a class diagram when structural relationships and constraints are under discussion.</li>
+<li>Avoid maintaining several diagrams that describe the same fact without a synchronization mechanism.</li>
+</ul>
+<h4>E. UAM — Unified Architecture Method and unified architectural views</h4>
+<p>For this syllabus, UAM is treated as a generic unified architecture method: an organization-specific way of aligning business needs with architecture views and engineering deliverables.</p>
+<p><strong>Important terminology qualification:</strong> UAM does not have one universally recognized, normative definition comparable to UML or TOGAF. The course therefore uses it as a practical architecture alignment approach, not as a claim that there is a single official UAM specification.</p>
+<p>Topics:</p>
+<ul>
+<li>Business-IT alignment.</li>
+<li>Stakeholder concern identification.</li>
+<li>Business capability mapping.</li>
+<li>Architecture principles.</li>
+<li>Business, information, application and technology views.</li>
+<li>Logical-to-physical architecture traceability.</li>
+<li>Architecture decision records.</li>
+<li>Architecture governance and consistency.</li>
+<li>Cross-view dependency mapping.</li>
+</ul>
+<p>A representative UAM-style architecture chain:</p>
+<p><code>Business objective → Business capability → System requirement → Architecture view → Design model → Implementation component</code></p>
+<h3 id="1-3-key-artifacts-and-deliverables">1.3 Key artifacts and deliverables</h3>
+<table>
+<thead>
+<tr>
+  <th>Artifact</th>
+  <th>Expected content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Stakeholder map</td>
+  <td>Actors, roles, goals and concerns</td>
+</tr>
+<tr>
+  <td>Business glossary</td>
+  <td>Shared terminology</td>
+</tr>
+<tr>
+  <td>Functional requirements model</td>
+  <td>Use cases and functional capabilities</td>
+</tr>
+<tr>
+  <td>Domain model</td>
+  <td>Core business entities and relationships</td>
+</tr>
+<tr>
+  <td>UML class diagram</td>
+  <td>Static object structure</td>
+</tr>
+<tr>
+  <td>UML sequence diagram</td>
+  <td>Interaction behavior</td>
+</tr>
+<tr>
+  <td>UML activity diagram</td>
+  <td>Business workflow</td>
+</tr>
+<tr>
+  <td>UML state diagram</td>
+  <td>Lifecycle states and transitions</td>
+</tr>
+<tr>
+  <td>Component diagram</td>
+  <td>Logical subsystem decomposition</td>
+</tr>
+<tr>
+  <td>Deployment diagram</td>
+  <td>Physical runtime topology</td>
+</tr>
+<tr>
+  <td>Architecture view catalog</td>
+  <td>Business, information, application and technology views</td>
+</tr>
+</tbody>
+</table>
+<h3 id="1-4-hands-on-lab">1.4 Hands-on lab</h3>
+<p><strong>Assignment: Model the marketplace using OOAD and UML.</strong></p>
+<ol>
+<li>Define the marketplace boundary and external actors.</li>
+<li>Create the business glossary.</li>
+<li>Extract the domain entities and value-oriented concepts.</li>
+<li>Develop the <code>Customer</code>, <code>Product</code>, <code>Order</code>, <code>Payment</code>, <code>Shipment</code> and <code>Seller</code> class models.</li>
+<li>Model the order creation workflow using an activity diagram.</li>
+<li>Design the checkout sequence diagram.</li>
+<li>Define the order state machine.</li>
+<li>Produce component and deployment diagrams.</li>
+<li>Review model consistency and eliminate unnecessary diagrams.</li>
+</ol>
+<p><strong>Expected deliverable:</strong> A UML-based logical system model with traceability from major business requirements to classes, interactions and components.</p>
+<h3 id="1-5-study-references">1.5 Study references</h3>
+<ul>
+<li>Grady Booch, James Rumbaugh and Ivar Jacobson — <em>The Unified Modeling Language User Guide</em>.</li>
+<li>Craig Larman — <em>Applying UML and Patterns</em>.</li>
+<li>Martin Fowler — <em>UML Distilled</em>.</li>
+<li>OMG — <a href="https://www.omg.org/spec/UML/2.5.1/">UML 2.5.1 specification</a>.</li>
+</ul>
+<hr />
+<h2 id="module-2-classic-and-full-lifecycle-process-methodologies">Module 2 — Classic and Full-Lifecycle Process Methodologies</h2>
+<p><strong>Suggested instruction:</strong> 18 hours | <strong>Independent study:</strong> 12 hours</p>
+<h3 id="2-1-module-overview">2.1 Module overview</h3>
+<p>Understand the evolution of structured systems analysis and object-oriented lifecycle methodologies.</p>
+<p>The module compares three distinct approaches:</p>
+<ul>
+<li>SSADM: structured, data/process-oriented systems analysis.</li>
+<li>RUP and OpenUP: iterative, use-case-driven and architecture-centric development.</li>
+<li>ICONIX: lightweight, requirements-to-design modeling.</li>
+</ul>
+<h4>Learning objectives</h4>
+<p>Learners will be able to:</p>
+<ul>
+<li>Analyze the historical foundations of structured systems design.</li>
+<li>Model the same business process using SSADM and object-oriented techniques.</li>
+<li>Explain RUP phases, workflows, disciplines and milestones.</li>
+<li>Apply OpenUP's lightweight process structure.</li>
+<li>Produce ICONIX models from use cases to implementation-level design.</li>
+<li>Compare document-heavy, iterative and streamlined methodologies.</li>
+</ul>
+<h3 id="2-2-detailed-topic-breakdown">2.2 Detailed topic breakdown</h3>
+<h4>A. SSADM — Structured Systems Analysis and Design Method</h4>
+<p>SSADM represents a structured, pre-object-oriented approach to systems development, traditionally emphasizing data flows, logical data structures and process decomposition.</p>
+<p><strong>Historical and conceptual foundation</strong></p>
+<ul>
+<li>Structured systems analysis.</li>
+<li>Functional decomposition.</li>
+<li>Process-oriented modeling.</li>
+<li>Logical versus physical data design.</li>
+<li>Separation of data and process representations.</li>
+<li>Requirements baselining.</li>
+<li>Stage-gated systems development.</li>
+</ul>
+<p><strong>Core modeling techniques</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Technique</th>
+  <th>Purpose</th>
+  <th>Marketplace example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Data Flow Diagram (DFD)</td>
+  <td>Represent data movement and transformation</td>
+  <td>Customer order submission</td>
+</tr>
+<tr>
+  <td>Logical Data Structure (LDS)</td>
+  <td>Represent entity structures and relationships</td>
+  <td>Customer, Order, Product and Seller</td>
+</tr>
+<tr>
+  <td>Entity Life History (ELH)</td>
+  <td>Model lifecycle events affecting an entity</td>
+  <td>Order creation, acceptance, fulfillment and cancellation</td>
+</tr>
+<tr>
+  <td>Process Specification</td>
+  <td>Define process logic and transformations</td>
+  <td>Payment authorization</td>
+</tr>
+<tr>
+  <td>Data Dictionary</td>
+  <td>Define data elements and structures</td>
+  <td>Order identifier and payment status</td>
+</tr>
+</tbody>
+</table>
+<p><strong>SSADM DFD analysis</strong></p>
+<ul>
+<li>Context diagram.</li>
+<li>Level-0 and Level-1 decomposition.</li>
+<li>Processes, data stores, external entities and data flows.</li>
+<li>Balancing parent and child diagrams.</li>
+<li>Logical data flow versus implementation architecture.</li>
+<li>Structured English and decision tables.</li>
+</ul>
+<p><strong>ELH modeling</strong></p>
+<ul>
+<li>Entity creation.</li>
+<li>Lifecycle event identification.</li>
+<li>Event sequencing.</li>
+<li>Conditional and optional events.</li>
+<li>Repeated events.</li>
+<li>Terminal conditions.</li>
+</ul>
+<p><strong>Why the industry shifted toward OOAD</strong></p>
+<p>SSADM is not obsolete in every context; its techniques remain useful for data flows, process analysis and legacy-system understanding.</p>
+<p>However, its traditional decomposition can create weaknesses when systems need:</p>
+<ul>
+<li>Encapsulation of state and behavior.</li>
+<li>Object identity and lifecycle modeling.</li>
+<li>Domain-rich interactions.</li>
+<li>Frequent incremental changes.</li>
+<li>Reusable behavioral abstractions.</li>
+<li>Direct modeling of complex business objects.</li>
+</ul>
+<p>OOAD integrates structural and behavioral views more naturally, though it introduces its own modeling and design challenges.</p>
+<h4>B. RUP — Rational Unified Process</h4>
+<p>RUP provides an iterative, use-case-driven and architecture-centric process framework.</p>
+<p><strong>Four lifecycle phases</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Phase</th>
+  <th>Main activities</th>
+  <th>Milestone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Inception</td>
+  <td>Define business scope, stakeholders, business case, major use cases, constraints and initial risks</td>
+  <td>Lifecycle Objectives</td>
+</tr>
+<tr>
+  <td>Elaboration</td>
+  <td>Establish and validate the architectural foundation, resolve major risks and refine requirements</td>
+  <td>Lifecycle Architecture</td>
+</tr>
+<tr>
+  <td>Construction</td>
+  <td>Develop and integrate remaining functionality through iterative builds and testing</td>
+  <td>Initial Operational Capability</td>
+</tr>
+<tr>
+  <td>Transition</td>
+  <td>Deploy the solution, resolve operational issues, train users and establish production readiness</td>
+  <td>Product Release</td>
+</tr>
+</tbody>
+</table>
+<p>These four phases are milestones and lifecycle periods, not the same thing as the process workflows performed within them.</p>
+<p><strong>RUP disciplines / workflows</strong></p>
+<p>Core engineering disciplines:</p>
+<ol>
+<li>Business Modeling.</li>
+<li>Requirements.</li>
+<li>Analysis and Design.</li>
+<li>Implementation.</li>
+<li>Test.</li>
+<li>Deployment.</li>
+</ol>
+<p>Supporting disciplines:</p>
+<ol start="7">
+<li>Project Management.</li>
+<li>Configuration and Change Management.</li>
+<li>Environment.</li>
+</ol>
+<p><strong>Advanced RUP concepts</strong></p>
+<ul>
+<li>Use-case-driven development.</li>
+<li>Architecture-centric development.</li>
+<li>Iterative and incremental delivery.</li>
+<li>Risk-driven planning.</li>
+<li>Architectural baseline.</li>
+<li>Executable architecture.</li>
+<li>Iteration planning.</li>
+<li>Requirements traceability.</li>
+<li>Configuration and change management.</li>
+<li>Continuous integration and testing.</li>
+<li>Risk management.</li>
+</ul>
+<h4>C. OpenUP — Open Unified Process</h4>
+<p>OpenUP is a lightweight, iterative process framework associated with the Eclipse Process Framework ecosystem.</p>
+<p>It reduces the formality of a full RUP implementation while retaining an architecture-aware and disciplined lifecycle.</p>
+<p><strong>Key characteristics</strong></p>
+<ul>
+<li>Iterative development.</li>
+<li>Collaborative team responsibility.</li>
+<li>Lightweight artifacts.</li>
+<li>Risk-focused development.</li>
+<li>Continuous stakeholder feedback.</li>
+<li>Incremental architecture.</li>
+<li>Explicit work products and tasks.</li>
+</ul>
+<p><strong>OpenUP core concepts</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Concept</th>
+  <th>Coverage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Roles</td>
+  <td>Stakeholder, analyst, architect, developer, tester and project manager responsibilities</td>
+</tr>
+<tr>
+  <td>Tasks</td>
+  <td>Activities performed by assigned roles</td>
+</tr>
+<tr>
+  <td>Work products</td>
+  <td>Requirements, architecture, design, code and test artifacts</td>
+</tr>
+<tr>
+  <td>Lifecycle</td>
+  <td>Project initiation, iteration execution and delivery</td>
+</tr>
+<tr>
+  <td>Discipline</td>
+  <td>Structured but lightweight engineering responsibilities</td>
+</tr>
+<tr>
+  <td>Tailoring</td>
+  <td>Adjusting artifacts and ceremonies to project risk and complexity</td>
+</tr>
+</tbody>
+</table>
+<p><strong>RUP versus OpenUP</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Dimension</th>
+  <th>RUP</th>
+  <th>OpenUP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Scope</td>
+  <td>Comprehensive process framework</td>
+  <td>Lightweight process framework</td>
+</tr>
+<tr>
+  <td>Formality</td>
+  <td>Can be heavily tailored but supports extensive governance</td>
+  <td>Designed to minimize process overhead</td>
+</tr>
+<tr>
+  <td>Artifacts</td>
+  <td>Broad process and engineering artifact set</td>
+  <td>Small, focused work-product set</td>
+</tr>
+<tr>
+  <td>Team use</td>
+  <td>Large and complex development environments</td>
+  <td>Smaller, agile and multidisciplinary teams</td>
+</tr>
+<tr>
+  <td>Adaptability</td>
+  <td>Tailorable</td>
+  <td>Lightweight by design</td>
+</tr>
+</tbody>
+</table>
+<h4>D. ICONIX Process</h4>
+<p>ICONIX is a streamlined, use-case-driven object-oriented process emphasizing traceability between requirements and detailed design.</p>
+<p>Its distinguishing feature is the use of robustness analysis as a bridge between informal use-case text and sequence-level object interactions.</p>
+<p><strong>Core four-diagram pipeline</strong></p>
+<ol>
+<li><strong>Use Case Diagram and Text</strong> — actor goals, scenarios and alternative flows.</li>
+<li><strong>Robustness Diagram</strong> — boundary, control and entity responsibilities.</li>
+<li><strong>Sequence Diagram</strong> — object-level interactions and message sequencing.</li>
+<li><strong>Class Diagram</strong> — design classes, methods and relationships.</li>
+</ol>
+<p><strong>Additional ICONIX topics</strong></p>
+<ul>
+<li>Domain model.</li>
+<li>GUI prototypes.</li>
+<li>Use-case completeness.</li>
+<li>Robustness analysis rules.</li>
+<li>Boundary-Control-Entity stereotypes.</li>
+<li>Sequence diagram derivation.</li>
+<li>Class responsibility allocation.</li>
+<li>Design walkthroughs.</li>
+<li>Traceability to implementation.</li>
+<li>Testing and design validation.</li>
+</ul>
+<p><strong>Important:</strong> Robustness diagrams are sometimes called the bridge between analysis and design; they are not one of the standard UML diagram types in the same sense as a class or sequence diagram.</p>
+<h3 id="2-3-key-artifacts-and-deliverables">2.3 Key artifacts and deliverables</h3>
+<table>
+<thead>
+<tr>
+  <th>Methodology</th>
+  <th>Required artifacts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>SSADM</td>
+  <td>Context DFD, decomposed DFDs, LDS/ERD, ELH, data dictionary and process specifications</td>
+</tr>
+<tr>
+  <td>RUP</td>
+  <td>Vision document, business use-case model, system use-case model, supplementary specifications, architecture description, iteration plans and test artifacts</td>
+</tr>
+<tr>
+  <td>OpenUP</td>
+  <td>Iteration plan, work items, architecture notebook, requirements and test work products</td>
+</tr>
+<tr>
+  <td>ICONIX</td>
+  <td>Domain model, use-case model, robustness diagrams, sequence diagrams, refined class diagrams and traceability matrix</td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-4-hands-on-lab">2.4 Hands-on lab</h3>
+<p><strong>Assignment: Model the order lifecycle using three process methodologies.</strong> Use the same business scenario: customer checkout through payment and shipment.</p>
+<p><strong>Part A: SSADM</strong></p>
+<ul>
+<li>Create a context diagram.</li>
+<li>Develop a Level-1 DFD.</li>
+<li>Model the logical data structure.</li>
+<li>Model the order entity lifecycle.</li>
+<li>Define the payment processing logic.</li>
+</ul>
+<p><strong>Part B: RUP / OpenUP</strong></p>
+<ul>
+<li>Write a project vision.</li>
+<li>Establish key risks.</li>
+<li>Define the main use cases.</li>
+<li>Identify the architectural baseline.</li>
+<li>Plan two incremental development iterations.</li>
+</ul>
+<p><strong>Part C: ICONIX</strong></p>
+<ul>
+<li>Create a checkout use case.</li>
+<li>Build a robustness model.</li>
+<li>Design the order/payment sequence.</li>
+<li>Refine the corresponding class diagram.</li>
+</ul>
+<p><strong>Expected deliverable:</strong> A methodology comparison dossier showing which model answers which design question and how requirements remain traceable.</p>
+<h3 id="2-5-study-references">2.5 Study references</h3>
+<ul>
+<li>Ivar Jacobson, Grady Booch and James Rumbaugh — <em>The Unified Software Development Process</em>.</li>
+<li>Philippe Kruchten — <em>The Rational Unified Process: An Introduction</em>.</li>
+<li>IBM Rational — <em>RUP Best Practices for Software Development Teams</em>.</li>
+<li>Doug Rosenberg and Matt Stephens — <em>Use Case Driven Object Modeling with UML</em>.</li>
+<li>Downs, Clare and Coe — <em>Structured Systems Analysis and Design Method: Application and Context</em>.</li>
+<li><a href="https://www.iconixsw.com/">ICONIX</a>.</li>
+</ul>
+<hr />
+<h2 id="module-3-specialized-object-and-model-driven-design-methods">Module 3 — Specialized Object and Model-Driven Design Methods</h2>
+<p><strong>Suggested instruction:</strong> 16 hours | <strong>Independent study:</strong> 12 hours</p>
+<h3 id="3-1-module-overview">3.1 Module overview</h3>
+<p>Examine design techniques that improve object responsibility assignment, incremental feature delivery and model abstraction across implementation platforms.</p>
+<p>The module introduces three distinct approaches:</p>
+<ul>
+<li>RDD: behavior and responsibility-driven object design.</li>
+<li>FDD: feature-oriented development with domain object modeling.</li>
+<li>MDA: separation of business and platform-specific models.</li>
+</ul>
+<h4>Learning objectives</h4>
+<p>Learners will be able to:</p>
+<ul>
+<li>Allocate responsibilities to objects based on behavior and collaboration.</li>
+<li>Use CRC cards to examine design alternatives.</li>
+<li>Decompose domain functionality into manageable client-valued features.</li>
+<li>Apply FDD's five development processes.</li>
+<li>Explain CIM, PIM and PSM separation.</li>
+<li>Evaluate the suitability of automated model transformations and code generation.</li>
+</ul>
+<h3 id="3-2-detailed-topic-breakdown">3.2 Detailed topic breakdown</h3>
+<h4>A. RDD — Responsibility-Driven Design</h4>
+<p>RDD focuses on designing collaborative communities of objects by assigning well-defined responsibilities. The central question is not simply &quot;What data should this class contain?&quot; It is &quot;What should this object know, do and decide?&quot;</p>
+<p><strong>Core concepts</strong></p>
+<ul>
+<li>Candidate identification.</li>
+<li>Object roles.</li>
+<li>Responsibilities.</li>
+<li>Collaborations.</li>
+<li>Purpose statements.</li>
+<li>Information holders.</li>
+<li>Service providers.</li>
+<li>Coordinators and controllers.</li>
+<li>Collaboration contracts.</li>
+<li>Control distribution.</li>
+</ul>
+<p><strong>CRC — Candidate/Class, Responsibility, Collaboration cards</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Card element</th>
+  <th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Candidate</td>
+  <td>Potential class, object, component or interface</td>
+</tr>
+<tr>
+  <td>Responsibilities</td>
+  <td>What it knows, does or decides</td>
+</tr>
+<tr>
+  <td>Collaborators</td>
+  <td>Other objects or components needed to fulfill those responsibilities</td>
+</tr>
+<tr>
+  <td>Purpose</td>
+  <td>Why the candidate exists in the solution</td>
+</tr>
+</tbody>
+</table>
+<p>RDD's CRC practice has evolved to include component and interface candidates, rather than restricting every candidate to a class.</p>
+<p><strong>Example</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Candidate</th>
+  <th>Responsibilities</th>
+  <th>Collaborators</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Order</td>
+  <td>Maintain order state and validate order invariants</td>
+  <td>Customer, OrderLine, Payment</td>
+</tr>
+<tr>
+  <td>InventoryReservation</td>
+  <td>Reserve or release stock</td>
+  <td>Inventory, Product</td>
+</tr>
+<tr>
+  <td>PaymentCoordinator</td>
+  <td>Coordinate payment authorization</td>
+  <td>PaymentGateway, Order</td>
+</tr>
+<tr>
+  <td>ShipmentPlanner</td>
+  <td>Allocate shipment and carrier</td>
+  <td>Warehouse, Carrier</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Advanced RDD topics</strong></p>
+<ul>
+<li>Assigning versus delegating responsibilities.</li>
+<li>Centralized, delegated and distributed control.</li>
+<li>Cohesion of object roles.</li>
+<li>Collaboration complexity.</li>
+<li>Information expert.</li>
+<li>Creator and controller responsibilities.</li>
+<li>Exception handling and recovery ownership.</li>
+<li>Responsibility allocation across services.</li>
+</ul>
+<h4>B. FDD — Feature-Driven Development</h4>
+<p>FDD organizes software delivery around client-valued features while preserving an overall domain model. Its structure is particularly interesting when multiple teams must deliver functionality across a shared business domain.</p>
+<p><strong>The five FDD processes</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Process</th>
+  <th>Core activity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. Develop an Overall Model</td>
+  <td>Build the shared domain object model</td>
+</tr>
+<tr>
+  <td>2. Build a Features List</td>
+  <td>Identify and organize client-valued features</td>
+</tr>
+<tr>
+  <td>3. Plan by Feature</td>
+  <td>Prioritize features, estimate work and assign responsibilities</td>
+</tr>
+<tr>
+  <td>4. Design by Feature</td>
+  <td>Design and inspect selected feature sets</td>
+</tr>
+<tr>
+  <td>5. Build by Feature</td>
+  <td>Implement, test, inspect and integrate features</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Feature decomposition</strong></p>
+<p>A useful feature description generally follows:</p>
+<p><code>&lt;action&gt; the &lt;result&gt; for/of a/an &lt;business object&gt;</code></p>
+<p>Examples:</p>
+<ul>
+<li>Calculate the shipping cost for an order.</li>
+<li>Reserve inventory for an order.</li>
+<li>Authorize payment for a checkout.</li>
+<li>Generate a shipment tracking identifier.</li>
+<li>Approve a product return.</li>
+</ul>
+<p><strong>Advanced FDD concepts</strong></p>
+<ul>
+<li>Domain object modeling.</li>
+<li>Chief Programmer role.</li>
+<li>Class ownership and feature-team organization.</li>
+<li>Feature prioritization.</li>
+<li>Work-package design.</li>
+<li>Code inspection.</li>
+<li>Regular builds.</li>
+<li>Progress visibility.</li>
+<li>Feature delivery metrics.</li>
+</ul>
+<p><strong>FDD limitations to examine</strong></p>
+<ul>
+<li>Individual class ownership may create knowledge silos.</li>
+<li>Feature decomposition can obscure cross-cutting architecture concerns.</li>
+<li>Excessive emphasis on the domain object model may slow discovery in volatile domains.</li>
+<li>Teams need integration and quality practices beyond the five processes.</li>
+</ul>
+<h4>C. MDA — Model-Driven Architecture</h4>
+<p>MDA is an OMG approach for expressing application behavior and business functionality independently of the technology platform and then refining that representation into implementation-specific models.</p>
+<p><strong>Three modeling levels</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Level</th>
+  <th>Meaning</th>
+  <th>Example content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>CIM — Computation Independent Model</td>
+  <td>Business concepts, objectives, processes, rules and system context</td>
+  <td>Marketplace checkout workflow</td>
+</tr>
+<tr>
+  <td>PIM — Platform Independent Model</td>
+  <td>Platform-neutral structure, behavior, services, constraints and business logic</td>
+  <td>Order service model without a specific framework</td>
+</tr>
+<tr>
+  <td>PSM — Platform Specific Model</td>
+  <td>Technology-specific details such as middleware, database mappings, frameworks and runtime configurations</td>
+  <td>Java/Spring and relational database mapping</td>
+</tr>
+<tr>
+  <td>Executable implementation</td>
+  <td>Generated or manually completed software</td>
+  <td>Application source, configuration and deployment artifacts</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Advanced MDA topics</strong></p>
+<ul>
+<li>Model transformations.</li>
+<li>Metamodels.</li>
+<li>Model-to-model transformations.</li>
+<li>Model-to-text transformations.</li>
+<li>OMG MOF.</li>
+<li>UML profiles.</li>
+<li>XMI interchange.</li>
+<li>Model validation.</li>
+<li>Code generation.</li>
+<li>Reverse engineering.</li>
+<li>Bidirectional synchronization.</li>
+<li>Transformation traceability.</li>
+</ul>
+<p><strong>MDA practical trade-offs</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Advantage</th>
+  <th>Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Platform independence</td>
+  <td>Abstractions may become too generic</td>
+</tr>
+<tr>
+  <td>Reusable domain models</td>
+  <td>Transformation tooling can be difficult</td>
+</tr>
+<tr>
+  <td>Standardized model exchange</td>
+  <td>Tool interoperability can be imperfect</td>
+</tr>
+<tr>
+  <td>Automated code generation</td>
+  <td>Generated code can become difficult to customize</td>
+</tr>
+<tr>
+  <td>Repeatability</td>
+  <td>Model and generated implementation may drift apart</td>
+</tr>
+</tbody>
+</table>
+<h3 id="3-3-key-artifacts-and-deliverables">3.3 Key artifacts and deliverables</h3>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Deliverables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>RDD</td>
+  <td>CRC cards, responsibility assignment matrix, collaboration diagrams and collaboration contracts</td>
+</tr>
+<tr>
+  <td>FDD</td>
+  <td>Overall domain model, feature list, feature sets, development plan, feature design models and build records</td>
+</tr>
+<tr>
+  <td>MDA</td>
+  <td>CIM, PIM, PSM, metamodel, transformation definitions and generated implementation artifacts</td>
+</tr>
+</tbody>
+</table>
+<h3 id="3-4-hands-on-lab">3.4 Hands-on lab</h3>
+<p><strong>Assignment: Design the inventory reservation and payment coordination capability.</strong></p>
+<p><strong>Part A: RDD</strong></p>
+<ul>
+<li>Create CRC cards for Order, InventoryReservation, PaymentCoordinator and ShipmentPlanner.</li>
+<li>Assign responsibility and collaboration relationships.</li>
+<li>Identify responsibility duplication.</li>
+<li>Examine alternative control structures.</li>
+</ul>
+<p><strong>Part B: FDD</strong></p>
+<ul>
+<li>Establish the domain model.</li>
+<li>Develop a feature list.</li>
+<li>Organize the feature hierarchy.</li>
+<li>Prioritize feature sets.</li>
+<li>Prepare design and build work packages.</li>
+</ul>
+<p><strong>Part C: MDA</strong></p>
+<ul>
+<li>Define the CIM business workflow.</li>
+<li>Build a platform-independent service model.</li>
+<li>Create a platform-specific implementation mapping for a Java/Spring and relational database architecture.</li>
+<li>Identify which pieces of implementation are generated versus manually maintained.</li>
+</ul>
+<p><strong>Expected deliverable:</strong> A responsibility-driven design model, a feature delivery plan and a model-transformation specification.</p>
+<h3 id="3-5-study-references">3.5 Study references</h3>
+<ul>
+<li>Rebecca Wirfs-Brock and Alan McKean — <em>Object Design: Roles, Responsibilities, and Collaborations</em>.</li>
+<li>Rebecca Wirfs-Brock and Brian Wilkerson — <em>Designing Object-Oriented Software</em>.</li>
+<li>Stephen Palmer and Mac Felsing — <em>A Practical Guide to Feature-Driven Development</em>.</li>
+<li>OMG — <a href="https://www.omg.org/mda/">Model-Driven Architecture</a>.</li>
+<li>OMG — <a href="https://www.omg.org/mda/">MDA specifications and resources</a>.</li>
+</ul>
+<hr />
+<h2 id="module-4-modern-architectural-modeling-equivalents">Module 4 — Modern Architectural Modeling Equivalents</h2>
+<p><strong>Suggested instruction:</strong> 18 hours | <strong>Independent study:</strong> 14 hours</p>
+<h3 id="4-1-module-overview">4.1 Module overview</h3>
+<p>Transition from object-oriented design models and lifecycle methodologies to architectural modeling frameworks used in contemporary software organizations.</p>
+<p>This module combines:</p>
+<ul>
+<li>C4 Model for architecture visualization.</li>
+<li>DDD for business-domain architecture.</li>
+<li>arc42 for architecture documentation and communication.</li>
+</ul>
+<h4>Learning objectives</h4>
+<p>Learners will be able to:</p>
+<ul>
+<li>Analyze system boundaries and component decomposition using C4.</li>
+<li>Design domain boundaries using DDD strategic design.</li>
+<li>Apply DDD tactical patterns to enforce domain invariants.</li>
+<li>Construct Context Maps for distributed business domains.</li>
+<li>Document architecture decisions and quality attributes using arc42.</li>
+<li>Combine architectural models and documentation without creating redundant artifacts.</li>
+</ul>
+<h3 id="4-2-detailed-topic-breakdown">4.2 Detailed topic breakdown</h3>
+<h4>A. C4 Model — Context, Containers, Components and Code</h4>
+<p>C4 is a hierarchical approach for visualizing software architecture at different levels of abstraction.</p>
+<p><strong>Four core levels</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Level</th>
+  <th>What it answers</th>
+  <th>Marketplace example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Context</td>
+  <td>What is the system and who interacts with it?</td>
+  <td>Marketplace, customers, sellers and partners</td>
+</tr>
+<tr>
+  <td>Container</td>
+  <td>What major applications and data stores make up the system?</td>
+  <td>Web application, APIs, databases, messaging</td>
+</tr>
+<tr>
+  <td>Component</td>
+  <td>What are the internal responsibilities of each container?</td>
+  <td>Order, Payment and Inventory components</td>
+</tr>
+<tr>
+  <td>Code</td>
+  <td>How is a specific component implemented?</td>
+  <td>Classes and interfaces inside Order Management</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Supplementary diagrams</strong></p>
+<ul>
+<li>System Landscape Diagram.</li>
+<li>Dynamic Diagram.</li>
+<li>Deployment Diagram.</li>
+</ul>
+<p><strong>Advanced C4 topics</strong></p>
+<ul>
+<li>System boundaries and trust boundaries.</li>
+<li>External dependencies.</li>
+<li>Container and service responsibilities.</li>
+<li>Technology annotations.</li>
+<li>Synchronous versus asynchronous relationships.</li>
+<li>Deployment topology.</li>
+<li>Diagram consistency.</li>
+<li>Architecture-as-code.</li>
+<li>Diagram versioning.</li>
+<li>Avoiding false precision.</li>
+</ul>
+<p><strong>Example deployment concerns</strong></p>
+<ul>
+<li>Application instances.</li>
+<li>API gateway.</li>
+<li>Database clusters.</li>
+<li>Cache services.</li>
+<li>Message broker.</li>
+<li>External payment providers.</li>
+<li>Shipping integrations.</li>
+<li>Observability platform.</li>
+</ul>
+<h4>B. DDD — Domain-Driven Design</h4>
+<p>DDD is a design approach for software in which the architecture and model are shaped around the business domain. It is especially valuable in complex domains where different business functions use similar words but have different meanings and rules.</p>
+<h5>Strategic design</h5>
+<p><strong>1. Ubiquitous Language</strong></p>
+<p>A consistent, shared vocabulary used by domain experts, analysts, architects and developers. The terms <code>Order</code>, <code>Payment</code>, <code>Shipment</code>, <code>Return</code> and <code>Refund</code> must have clear business definitions.</p>
+<p><strong>2. Subdomains</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Subdomain</th>
+  <th>Classification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Order Management</td>
+  <td>Core candidate</td>
+</tr>
+<tr>
+  <td>Inventory Management</td>
+  <td>Core candidate</td>
+</tr>
+<tr>
+  <td>Payment Processing</td>
+  <td>Supporting or core, depending on strategy</td>
+</tr>
+<tr>
+  <td>Logistics Integration</td>
+  <td>Supporting</td>
+</tr>
+<tr>
+  <td>Customer Notifications</td>
+  <td>Generic</td>
+</tr>
+<tr>
+  <td>Product Catalog</td>
+  <td>Core or supporting, depending on competitive differentiation</td>
+</tr>
+</tbody>
+</table>
+<p>Classification should be driven by the business strategy, not simply by technical complexity.</p>
+<p><strong>3. Bounded Contexts</strong></p>
+<p>An explicit boundary within which a model and its language have a consistent meaning.</p>
+<p>Potential bounded contexts:</p>
+<ul>
+<li>Customer Context.</li>
+<li>Seller Context.</li>
+<li>Catalog Context.</li>
+<li>Inventory Context.</li>
+<li>Order Context.</li>
+<li>Payment Context.</li>
+<li>Fulfillment Context.</li>
+<li>Logistics Context.</li>
+<li>Returns Context.</li>
+</ul>
+<p><strong>4. Context Mapping</strong></p>
+<p>Understand relationships between bounded contexts.</p>
+<table>
+<thead>
+<tr>
+  <th>Pattern</th>
+  <th>Architectural meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Shared Kernel</td>
+  <td>A deliberately shared part of the model</td>
+</tr>
+<tr>
+  <td>Customer-Supplier</td>
+  <td>An upstream supplier serves a downstream consumer</td>
+</tr>
+<tr>
+  <td>Conformist</td>
+  <td>Downstream adopts upstream model</td>
+</tr>
+<tr>
+  <td>Anti-Corruption Layer</td>
+  <td>Translation protects the downstream domain model</td>
+</tr>
+<tr>
+  <td>Open Host Service</td>
+  <td>Published interface for integration</td>
+</tr>
+<tr>
+  <td>Published Language</td>
+  <td>Shared, documented integration contract</td>
+</tr>
+<tr>
+  <td>Partnership</td>
+  <td>Two teams jointly evolve their integration</td>
+</tr>
+<tr>
+  <td>Separate Ways</td>
+  <td>Contexts intentionally remain unintegrated</td>
+</tr>
+</tbody>
+</table>
+<h5>Tactical design</h5>
+<table>
+<thead>
+<tr>
+  <th>Tactical concept</th>
+  <th>Purpose</th>
+  <th>Marketplace example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Entity</td>
+  <td>Identity-based domain object</td>
+  <td>Order</td>
+</tr>
+<tr>
+  <td>Value Object</td>
+  <td>Immutable concept defined by value</td>
+  <td>Money, Address</td>
+</tr>
+<tr>
+  <td>Aggregate</td>
+  <td>Consistency boundary</td>
+  <td>Order aggregate</td>
+</tr>
+<tr>
+  <td>Aggregate Root</td>
+  <td>External access point for aggregate changes</td>
+  <td>Order</td>
+</tr>
+<tr>
+  <td>Domain Event</td>
+  <td>Business-significant occurrence</td>
+  <td>OrderPlaced</td>
+</tr>
+<tr>
+  <td>Repository</td>
+  <td>Access to aggregate persistence</td>
+  <td>OrderRepository</td>
+</tr>
+<tr>
+  <td>Factory</td>
+  <td>Controlled object construction</td>
+  <td>OrderFactory</td>
+</tr>
+<tr>
+  <td>Domain Service</td>
+  <td>Domain operation that does not naturally belong to one entity</td>
+  <td>ShippingPriceCalculation</td>
+</tr>
+<tr>
+  <td>Application Service</td>
+  <td>Orchestrates application use cases</td>
+  <td>CheckoutApplicationService</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Advanced DDD discussions</strong></p>
+<ul>
+<li>Aggregate boundaries.</li>
+<li>Transactional consistency.</li>
+<li>Aggregate sizing.</li>
+<li>Domain invariants.</li>
+<li>Domain events versus integration events.</li>
+<li>Eventual consistency.</li>
+<li>Repository abstraction.</li>
+<li>Application/domain/infrastructure separation.</li>
+<li>Domain services versus application services.</li>
+<li>Context boundaries versus deployment boundaries.</li>
+<li>DDD and microservices.</li>
+<li>DDD in modular monoliths.</li>
+<li>Event storming.</li>
+<li>Collaborative domain modeling.</li>
+</ul>
+<h4>C. arc42 — Architecture Documentation Framework</h4>
+<p>arc42 provides a practical twelve-section structure for architecture documentation. It is intended to document essential architecture information rather than force every team into a heavy formal process.</p>
+<p><strong>The 12 sections</strong></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:right">No.</th>
+  <th>Section</th>
+  <th>Expected content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:right">1</td>
+  <td>Introduction and Goals</td>
+  <td>System purpose, stakeholders, goals and quality objectives</td>
+</tr>
+<tr>
+  <td style="text-align:right">2</td>
+  <td>Architecture Constraints</td>
+  <td>Technical, organizational and regulatory constraints</td>
+</tr>
+<tr>
+  <td style="text-align:right">3</td>
+  <td>Context and Scope</td>
+  <td>External systems, actors and boundaries</td>
+</tr>
+<tr>
+  <td style="text-align:right">4</td>
+  <td>Solution Strategy</td>
+  <td>Major design principles and architectural choices</td>
+</tr>
+<tr>
+  <td style="text-align:right">5</td>
+  <td>Building Block View</td>
+  <td>Components, modules and structural decomposition</td>
+</tr>
+<tr>
+  <td style="text-align:right">6</td>
+  <td>Runtime View</td>
+  <td>Interaction and behavior during important scenarios</td>
+</tr>
+<tr>
+  <td style="text-align:right">7</td>
+  <td>Deployment View</td>
+  <td>Infrastructure, runtime nodes and deployment</td>
+</tr>
+<tr>
+  <td style="text-align:right">8</td>
+  <td>Crosscutting Concepts</td>
+  <td>Security, logging, persistence, messaging and other shared patterns</td>
+</tr>
+<tr>
+  <td style="text-align:right">9</td>
+  <td>Architecture Decisions</td>
+  <td>Significant decisions and alternatives</td>
+</tr>
+<tr>
+  <td style="text-align:right">10</td>
+  <td>Quality Requirements</td>
+  <td>Quality attribute scenarios and acceptance criteria</td>
+</tr>
+<tr>
+  <td style="text-align:right">11</td>
+  <td>Risks and Technical Debt</td>
+  <td>Known architectural weaknesses and technical risks</td>
+</tr>
+<tr>
+  <td style="text-align:right">12</td>
+  <td>Glossary</td>
+  <td>Business and technical terminology</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quality attribute scenarios</strong></p>
+<p>Study how to formalize:</p>
+<ul>
+<li>Performance.</li>
+<li>Availability.</li>
+<li>Security.</li>
+<li>Scalability.</li>
+<li>Modifiability.</li>
+<li>Interoperability.</li>
+<li>Reliability.</li>
+<li>Testability.</li>
+<li>Operability.</li>
+</ul>
+<p>Example:</p>
+<blockquote>
+<p>During a promotional event, a sudden increase in checkout requests must not cause duplicate orders or overselling, while the system remains within its defined response-time and availability objectives.</p>
+</blockquote>
+<p><strong>Architecture decision records</strong></p>
+<p>For each major architectural decision document:</p>
+<ul>
+<li>Context.</li>
+<li>Decision drivers.</li>
+<li>Alternatives considered.</li>
+<li>Decision.</li>
+<li>Positive and negative consequences.</li>
+<li>Risks.</li>
+<li>Revisit triggers.</li>
+</ul>
+<h3 id="4-3-c4-ddd-and-arc42-working-together">4.3 C4, DDD and arc42 working together</h3>
+<p>These frameworks solve different problems and should not be treated as competitors.</p>
+<table>
+<thead>
+<tr>
+  <th>Framework</th>
+  <th>Primary question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>DDD</td>
+  <td>How should the business domain and model boundaries be structured?</td>
+</tr>
+<tr>
+  <td>C4</td>
+  <td>How should stakeholders visualize the software system?</td>
+</tr>
+<tr>
+  <td>arc42</td>
+  <td>How should the architecture and its decisions be documented?</td>
+</tr>
+</tbody>
+</table>
+<p>A practical combination:</p>
+<p><code>DDD Context Map → C4 System Context → C4 Container Diagram → C4 Component Diagram → arc42 Runtime View → ADRs</code></p>
+<h3 id="4-4-key-artifacts-and-deliverables">4.4 Key artifacts and deliverables</h3>
+<table>
+<thead>
+<tr>
+  <th>Framework</th>
+  <th>Deliverables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C4</td>
+  <td>System Context, Container, Component, Deployment and Dynamic diagrams</td>
+</tr>
+<tr>
+  <td>DDD</td>
+  <td>Domain glossary, subdomain map, Context Map, aggregates, entities, value objects and domain events</td>
+</tr>
+<tr>
+  <td>arc42</td>
+  <td>Twelve-section architecture documentation, quality scenarios, risk register and ADR set</td>
+</tr>
+</tbody>
+</table>
+<h3 id="4-5-hands-on-lab">4.5 Hands-on lab</h3>
+<p><strong>Assignment: Architect the marketplace using DDD, C4 and arc42.</strong></p>
+<ol>
+<li>Run an event-storming exercise for checkout and fulfillment.</li>
+<li>Identify core, supporting and generic subdomains.</li>
+<li>Define bounded contexts and Context Maps.</li>
+<li>Design Order and Inventory aggregates.</li>
+<li>Define domain events and integration boundaries.</li>
+<li>Create C4 context, container and component diagrams.</li>
+<li>Produce a deployment view.</li>
+<li>Document the solution using all twelve arc42 sections.</li>
+<li>Record at least five significant architecture decisions.</li>
+</ol>
+<p><strong>Expected deliverable:</strong> A domain-driven architectural model supported by C4 diagrams, an arc42 documentation set and a decision record repository.</p>
+<h3 id="4-6-study-references">4.6 Study references</h3>
+<ul>
+<li>Eric Evans — <em>Domain-Driven Design: Tackling Complexity in the Heart of Software</em>.</li>
+<li>Vaughn Vernon — <em>Implementing Domain-Driven Design</em>.</li>
+<li>Sam Newman — <em>Building Microservices</em>.</li>
+<li>Simon Brown — <em>Software Architecture for Developers</em>.</li>
+<li><a href="https://c4model.com/">C4 Model official documentation</a>.</li>
+<li><a href="https://arc42.org/">arc42 documentation</a>.</li>
+</ul>
+<hr />
+<h2 id="module-5-enterprise-and-systems-level-architecture-frameworks">Module 5 — Enterprise and Systems-Level Architecture Frameworks</h2>
+<p><strong>Suggested instruction:</strong> 20 hours | <strong>Independent study:</strong> 16 hours</p>
+<h3 id="5-1-module-overview">5.1 Module overview</h3>
+<p>Introduce enterprise architecture frameworks and system-level modeling approaches that extend beyond individual applications.</p>
+<p>This module develops the ability to reason about:</p>
+<ul>
+<li>Enterprise-wide architecture alignment.</li>
+<li>Business and technology transformation.</li>
+<li>Architecture repositories and governance.</li>
+<li>Requirements and traceability across multiple disciplines.</li>
+<li>Complex hardware-software and socio-technical systems.</li>
+</ul>
+<h4>Learning objectives</h4>
+<p>Learners will be able to:</p>
+<ul>
+<li>Analyze enterprise architecture from business, data, application and technology perspectives.</li>
+<li>Apply the TOGAF ADM lifecycle to enterprise transformation.</li>
+<li>Contrast the purposes of TOGAF and Zachman.</li>
+<li>Map architecture artifacts to stakeholder questions.</li>
+<li>Explain MBSE and the role of SysML.</li>
+<li>Model system requirements, constraints and behavior.</li>
+<li>Evaluate when enterprise or systems-level modeling is justified.</li>
+</ul>
+<h3 id="5-2-detailed-topic-breakdown">5.2 Detailed topic breakdown</h3>
+<h4>A. TOGAF — The Open Group Architecture Framework</h4>
+<p>TOGAF provides an enterprise architecture framework including concepts, ADM methods, architecture content, techniques, governance and implementation guidance. The TOGAF Standard, 10th Edition is the principal reference for this syllabus.</p>
+<p><strong>Four enterprise architecture domains</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Domain</th>
+  <th>Coverage</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Business Architecture</td>
+  <td>Strategy, capabilities, processes and organizational structure</td>
+  <td>Marketplace order fulfillment capability</td>
+</tr>
+<tr>
+  <td>Data Architecture</td>
+  <td>Logical and physical data assets</td>
+  <td>Customer, Order and Product information</td>
+</tr>
+<tr>
+  <td>Application Architecture</td>
+  <td>Application services and system interactions</td>
+  <td>Order and Payment applications</td>
+</tr>
+<tr>
+  <td>Technology Architecture</td>
+  <td>Infrastructure, platforms and deployment technologies</td>
+  <td>Cloud infrastructure, databases and network</td>
+</tr>
+</tbody>
+</table>
+<p><strong>TOGAF ADM</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Phase</th>
+  <th>Main purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Preliminary Phase</td>
+  <td>Establish the architecture capability, principles, governance structure and tailoring approach</td>
+</tr>
+<tr>
+  <td>Phase A — Architecture Vision</td>
+  <td>Define scope, stakeholders, business case and high-level target architecture</td>
+</tr>
+<tr>
+  <td>Phase B — Business Architecture</td>
+  <td>Model business capabilities, processes, organizational roles and value streams</td>
+</tr>
+<tr>
+  <td>Phase C — Information Systems Architectures</td>
+  <td>Develop Data Architecture and Application Architecture</td>
+</tr>
+<tr>
+  <td>Phase D — Technology Architecture</td>
+  <td>Design infrastructure, platforms, networks and technology services</td>
+</tr>
+<tr>
+  <td>Phase E — Opportunities and Solutions</td>
+  <td>Identify implementation initiatives, solution building blocks and transition options</td>
+</tr>
+<tr>
+  <td>Phase F — Migration Planning</td>
+  <td>Prioritize projects and establish an implementation and migration roadmap</td>
+</tr>
+<tr>
+  <td>Phase G — Implementation Governance</td>
+  <td>Govern implementation against the approved architecture</td>
+</tr>
+<tr>
+  <td>Phase H — Architecture Change Management</td>
+  <td>Monitor business and technology changes and manage architecture evolution</td>
+</tr>
+<tr>
+  <td>Requirements Management</td>
+  <td>Continuous requirements management across all ADM phases</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Advanced TOGAF topics</strong></p>
+<ul>
+<li>Architecture principles.</li>
+<li>Architecture Vision.</li>
+<li>Stakeholder management.</li>
+<li>Architecture Definition Document.</li>
+<li>Architecture Requirements Specification.</li>
+<li>Architecture Repository.</li>
+<li>Architecture Continuum.</li>
+<li>Enterprise Continuum.</li>
+<li>Architecture Capability Framework.</li>
+<li>Architecture Governance.</li>
+<li>Architecture Contracts.</li>
+<li>Compliance assessments.</li>
+<li>Architecture Roadmaps.</li>
+<li>Transition Architectures.</li>
+<li>Business capability mapping.</li>
+<li>Gap analysis.</li>
+<li>Migration planning.</li>
+<li>Architecture change management.</li>
+</ul>
+<p><strong>ADM implementation exercise</strong></p>
+<p>For the marketplace transformation:</p>
+<ul>
+<li>Baseline architecture: legacy commerce system.</li>
+<li>Target architecture: modern marketplace platform.</li>
+<li>Gap analysis: duplicated inventory systems, manual settlement, limited integration.</li>
+<li>Transition architecture: unified order management and API-based partner integration.</li>
+<li>Roadmap: incremental capability modernization.</li>
+</ul>
+<h4>B. Zachman Framework</h4>
+<p>The Zachman Framework is a structured enterprise description schema based on six interrogatives and six levels of abstraction.</p>
+<p>A key distinction: Zachman is an ontology/classification structure for enterprise descriptions, not a development lifecycle or implementation methodology.</p>
+<p><strong>The six interrogatives</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Column</th>
+  <th>Core question</th>
+  <th>Architecture concern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>What</td>
+  <td>What information or things are involved?</td>
+  <td>Data</td>
+</tr>
+<tr>
+  <td>How</td>
+  <td>How does the enterprise operate?</td>
+  <td>Function/process</td>
+</tr>
+<tr>
+  <td>Where</td>
+  <td>Where does the activity occur?</td>
+  <td>Location/network</td>
+</tr>
+<tr>
+  <td>Who</td>
+  <td>Who is involved?</td>
+  <td>People/roles</td>
+</tr>
+<tr>
+  <td>When</td>
+  <td>When does the event occur?</td>
+  <td>Time/events</td>
+</tr>
+<tr>
+  <td>Why</td>
+  <td>Why is the enterprise structured this way?</td>
+  <td>Motivation/strategy</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The six perspectives</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Perspective</th>
+  <th>Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Planner</td>
+  <td>Scope and contextual view</td>
+</tr>
+<tr>
+  <td>Owner</td>
+  <td>Business model</td>
+</tr>
+<tr>
+  <td>Designer</td>
+  <td>Logical system design</td>
+</tr>
+<tr>
+  <td>Builder</td>
+  <td>Physical implementation</td>
+</tr>
+<tr>
+  <td>Subcontractor</td>
+  <td>Detailed technical specifications</td>
+</tr>
+<tr>
+  <td>Functioning Enterprise</td>
+  <td>Operational implementation</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Advanced topics</strong></p>
+<ul>
+<li>Ontology versus methodology.</li>
+<li>Business and technology perspectives.</li>
+<li>Model completeness.</li>
+<li>Cross-cell traceability.</li>
+<li>Artifact ownership.</li>
+<li>Enterprise repository structure.</li>
+<li>Relationship between Zachman and TOGAF.</li>
+</ul>
+<p><strong>TOGAF versus Zachman</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Dimension</th>
+  <th>TOGAF</th>
+  <th>Zachman</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Type</td>
+  <td>Enterprise architecture framework and method</td>
+  <td>Enterprise architecture ontology/schema</td>
+</tr>
+<tr>
+  <td>Primary purpose</td>
+  <td>Guide architecture development and governance</td>
+  <td>Classify enterprise architectural descriptions</td>
+</tr>
+<tr>
+  <td>Lifecycle</td>
+  <td>ADM phases</td>
+  <td>No prescribed lifecycle</td>
+</tr>
+<tr>
+  <td>Governance</td>
+  <td>Explicit governance guidance</td>
+  <td>Does not prescribe process governance</td>
+</tr>
+<tr>
+  <td>Deliverables</td>
+  <td>Architecture definitions, roadmaps and repositories</td>
+  <td>Structured views and descriptions</td>
+</tr>
+<tr>
+  <td>Best use</td>
+  <td>Enterprise transformation</td>
+  <td>Architecture completeness and classification</td>
+</tr>
+</tbody>
+</table>
+<h4>C. MBSE — Model-Based Systems Engineering</h4>
+<p>MBSE applies formal models to the specification, design, analysis, verification and validation of complex systems.</p>
+<p>Unlike application-level design, MBSE may model software, hardware, physical components, people, operating environments and their interactions as part of one engineered system.</p>
+<p><strong>Core topics</strong></p>
+<ul>
+<li>Systems engineering lifecycle.</li>
+<li>Requirements engineering.</li>
+<li>Stakeholder needs.</li>
+<li>System architecture decomposition.</li>
+<li>Functional allocation.</li>
+<li>Interface control.</li>
+<li>Constraints and performance modeling.</li>
+<li>Verification and validation.</li>
+<li>Traceability.</li>
+<li>Digital engineering.</li>
+<li>Model-based acquisition and lifecycle management.</li>
+</ul>
+<h4>D. SysML — Systems Modeling Language</h4>
+<p>SysML extends UML's modeling foundations for systems engineering.</p>
+<p>The course should teach traditional SysML v1 modeling and then introduce SysML v2 as a significant evolution. OMG approved SysML v2 for final adoption in July 2025, alongside KerML and related API/service specifications.</p>
+<p><strong>Important SysML v1 diagram families</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Diagram</th>
+  <th>Purpose</th>
+  <th>Marketplace/logistics example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Requirement Diagram</td>
+  <td>Requirements and traceability relationships</td>
+  <td>Delivery-time requirements</td>
+</tr>
+<tr>
+  <td>Block Definition Diagram (BDD)</td>
+  <td>System elements and their relationships</td>
+  <td>Marketplace system decomposition</td>
+</tr>
+<tr>
+  <td>Internal Block Diagram (IBD)</td>
+  <td>Internal structure and connections</td>
+  <td>Warehouse system integration</td>
+</tr>
+<tr>
+  <td>Activity Diagram</td>
+  <td>Operational workflow</td>
+  <td>Order fulfillment</td>
+</tr>
+<tr>
+  <td>Sequence Diagram</td>
+  <td>Interaction flow</td>
+  <td>Customer checkout</td>
+</tr>
+<tr>
+  <td>State Machine Diagram</td>
+  <td>Lifecycle behavior</td>
+  <td>Shipment status</td>
+</tr>
+<tr>
+  <td>Parametric Diagram</td>
+  <td>Mathematical constraints and relationships</td>
+  <td>Delivery capacity and cost constraints</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Advanced SysML topics</strong></p>
+<ul>
+<li>Blocks and ports.</li>
+<li>Item flows.</li>
+<li>Connectors.</li>
+<li>Allocation.</li>
+<li>Requirements decomposition.</li>
+<li>Derive, satisfy, verify and refine relationships.</li>
+<li>Constraint blocks.</li>
+<li>Parametric analysis.</li>
+<li>Verification cases.</li>
+<li>Interface modeling.</li>
+<li>Model validation.</li>
+</ul>
+<p><strong>SysML v2 evolution</strong></p>
+<ul>
+<li>Textual and graphical notation.</li>
+<li>More precise semantics.</li>
+<li>Improved model interoperability.</li>
+<li>API-based access to models.</li>
+<li>KerML as its semantic foundation.</li>
+<li>Integration with modern model-driven engineering practices.</li>
+</ul>
+<h3 id="5-3-key-artifacts-and-deliverables">5.3 Key artifacts and deliverables</h3>
+<table>
+<thead>
+<tr>
+  <th>Framework</th>
+  <th>Expected deliverables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>TOGAF</td>
+  <td>Architecture Vision, principles, baseline and target architectures, gap analysis, Architecture Definition Document, roadmap and migration plan</td>
+</tr>
+<tr>
+  <td>Zachman</td>
+  <td>Six-by-six architecture classification matrix and representative enterprise descriptions</td>
+</tr>
+<tr>
+  <td>MBSE</td>
+  <td>System requirements model, functional decomposition, verification traceability and system behavior model</td>
+</tr>
+<tr>
+  <td>SysML</td>
+  <td>BDD, IBD, requirements, activity, sequence, state-machine and parametric models</td>
+</tr>
+</tbody>
+</table>
+<h3 id="5-4-hands-on-lab">5.4 Hands-on lab</h3>
+<p><strong>Assignment: Enterprise modernization and logistics system modeling.</strong></p>
+<p><strong>Part A: TOGAF</strong></p>
+<ul>
+<li>Define architecture principles.</li>
+<li>Establish business and IT architecture scope.</li>
+<li>Conduct baseline assessment.</li>
+<li>Create a target-state business capability model.</li>
+<li>Develop target data, application and technology architectures.</li>
+<li>Perform gap analysis.</li>
+<li>Define migration and transition architecture.</li>
+<li>Develop implementation governance checkpoints.</li>
+</ul>
+<p><strong>Part B: Zachman</strong></p>
+<ul>
+<li>Map representative business, data, process and technology artifacts into the matrix.</li>
+<li>Identify missing descriptions.</li>
+<li>Analyze architecture traceability gaps.</li>
+</ul>
+<p><strong>Part C: MBSE / SysML</strong></p>
+<ul>
+<li>Define requirements for the delivery system.</li>
+<li>Model logistics subsystem decomposition.</li>
+<li>Produce internal block and activity diagrams.</li>
+<li>Model shipment lifecycle states.</li>
+<li>Define a parametric delivery capacity model.</li>
+<li>Link system requirements to verification cases.</li>
+</ul>
+<p><strong>Expected deliverable:</strong> An enterprise architecture roadmap, Zachman classification matrix and an integrated systems model.</p>
+<h3 id="5-5-study-references">5.5 Study references</h3>
+<ul>
+<li>The Open Group — <a href="https://www.opengroup.org/togaf">TOGAF Standard, 10th Edition</a>.</li>
+<li>John Zachman — <a href="https://www.zachman.com/about-the-zachman-framework">About the Zachman Framework</a>.</li>
+<li>INCOSE — <em>Systems Engineering Handbook</em>.</li>
+<li>Friedenthal, Moore and Steiner — <em>A Practical Guide to SysML</em>.</li>
+<li>OMG — <a href="https://www.omg.org/sysml/">SysML v2</a>.</li>
+</ul>
+<hr />
+<h2 id="module-6-comparative-synthesis-and-framework-selection">Module 6 — Comparative Synthesis and Framework Selection</h2>
+<p><strong>Suggested instruction:</strong> 12 hours | <strong>Independent study:</strong> 16 hours</p>
+<h3 id="6-1-module-overview">6.1 Module overview</h3>
+<p>Integrate all previously covered methodologies and modeling frameworks into one coherent system engineering approach.</p>
+<p>The goal is not to select a universal winner. It is to identify the appropriate combination of methods for a particular system, team, delivery model and enterprise environment.</p>
+<h4>Learning objectives</h4>
+<p>Learners will be able to:</p>
+<ul>
+<li>Contrast traditional and modern methodologies across business and technical contexts.</li>
+<li>Evaluate the suitability of each method against complexity, agility and governance needs.</li>
+<li>Identify failure modes and methodology misuse.</li>
+<li>Design a hybrid software engineering lifecycle.</li>
+<li>Combine enterprise, domain, application and system modeling practices.</li>
+<li>Architect and defend a complete solution using a common case study.</li>
+</ul>
+<h3 id="6-2-cross-framework-comparison-matrix">6.2 Cross-framework comparison matrix</h3>
+<table>
+<thead>
+<tr>
+  <th>Method / Framework</th>
+  <th>Primary focus</th>
+  <th>Typical artifacts</th>
+  <th>Ceremony / modeling weight</th>
+  <th>Best fit</th>
+  <th>Common failure mode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>SSADM</td>
+  <td>Structured systems analysis</td>
+  <td>DFD, LDS, ELH</td>
+  <td>High</td>
+  <td>Legacy and process-heavy systems</td>
+  <td>Excessive upfront decomposition</td>
+</tr>
+<tr>
+  <td>OOAD</td>
+  <td>Object-oriented analysis and design</td>
+  <td>Domain and class models</td>
+  <td>Medium</td>
+  <td>Business applications</td>
+  <td>Weak or overly technical domain models</td>
+</tr>
+<tr>
+  <td>OOMD</td>
+  <td>Object structure and behavior modeling</td>
+  <td>Object, class and interaction models</td>
+  <td>Medium</td>
+  <td>Object-heavy application design</td>
+  <td>Modeling objects without meaningful responsibilities</td>
+</tr>
+<tr>
+  <td>UML</td>
+  <td>Standardized system modeling</td>
+  <td>Structural and behavioral diagrams</td>
+  <td>Variable</td>
+  <td>Software design and communication</td>
+  <td>Diagram bloat</td>
+</tr>
+<tr>
+  <td>UAM-style approach</td>
+  <td>Business-IT architecture alignment</td>
+  <td>Architecture views and traceability</td>
+  <td>Variable</td>
+  <td>Organizational alignment</td>
+  <td>Ambiguous terminology and custom process overhead</td>
+</tr>
+<tr>
+  <td>RUP</td>
+  <td>Iterative architecture-centric lifecycle</td>
+  <td>Use cases, architecture models, iteration plans</td>
+  <td>Medium to high</td>
+  <td>Large, risk-intensive systems</td>
+  <td>Over-customized heavyweight process</td>
+</tr>
+<tr>
+  <td>OpenUP</td>
+  <td>Lightweight iterative lifecycle</td>
+  <td>Work products and iteration plans</td>
+  <td>Low to medium</td>
+  <td>Smaller agile teams</td>
+  <td>Losing necessary architecture discipline</td>
+</tr>
+<tr>
+  <td>ICONIX</td>
+  <td>Requirements-to-design traceability</td>
+  <td>Use case, robustness, sequence and class diagrams</td>
+  <td>Medium</td>
+  <td>Use-case-intensive design</td>
+  <td>Weak handling of architecture-wide concerns</td>
+</tr>
+<tr>
+  <td>RDD</td>
+  <td>Object responsibilities</td>
+  <td>CRC cards and collaborations</td>
+  <td>Low</td>
+  <td>Object-level design</td>
+  <td>Missing wider domain and system boundaries</td>
+</tr>
+<tr>
+  <td>FDD</td>
+  <td>Incremental feature delivery</td>
+  <td>Domain model, features and feature plans</td>
+  <td>Medium</td>
+  <td>Larger feature-oriented teams</td>
+  <td>Class ownership silos and limited cross-cutting control</td>
+</tr>
+<tr>
+  <td>MDA</td>
+  <td>Model transformation</td>
+  <td>CIM, PIM and PSM</td>
+  <td>High where automation is used</td>
+  <td>Product families and repeatable system generation</td>
+  <td>Model/code divergence</td>
+</tr>
+<tr>
+  <td>C4</td>
+  <td>Software architecture visualization</td>
+  <td>Context, Container, Component, Code</td>
+  <td>Low</td>
+  <td>Modern application architecture</td>
+  <td>Inconsistent abstraction and diagram scope</td>
+</tr>
+<tr>
+  <td>DDD</td>
+  <td>Domain modeling and boundaries</td>
+  <td>Context Map, aggregates and events</td>
+  <td>Medium</td>
+  <td>Complex business domains</td>
+  <td>Over-engineered aggregates or artificial microservices</td>
+</tr>
+<tr>
+  <td>arc42</td>
+  <td>Architecture documentation</td>
+  <td>Twelve-section architecture description</td>
+  <td>Low to medium</td>
+  <td>Architecture communication</td>
+  <td>Documentation not kept current</td>
+</tr>
+<tr>
+  <td>TOGAF</td>
+  <td>Enterprise architecture</td>
+  <td>ADM artifacts and architecture roadmaps</td>
+  <td>High</td>
+  <td>Enterprise-wide transformation</td>
+  <td>Bureaucracy disconnected from delivery</td>
+</tr>
+<tr>
+  <td>Zachman</td>
+  <td>Enterprise architecture ontology</td>
+  <td>Six-by-six classification matrix</td>
+  <td>Low process weight; broad coverage</td>
+  <td>Architecture completeness</td>
+  <td>Treating the matrix as an execution methodology</td>
+</tr>
+<tr>
+  <td>MBSE / SysML</td>
+  <td>Whole-system modeling</td>
+  <td>Requirement, structure, behavior and parametric models</td>
+  <td>High</td>
+  <td>Complex socio-technical and embedded systems</td>
+  <td>Modeling overhead without verification value</td>
+</tr>
+</tbody>
+</table>
+<h3 id="6-3-framework-selection-decision-playbook">6.3 Framework selection decision playbook</h3>
+<h4>Scenario A: Enterprise-wide modernization</h4>
+<p><strong>Recommended combination: TOGAF + Zachman + C4 + arc42</strong></p>
+<ul>
+<li>TOGAF guides the architecture lifecycle and transformation roadmap.</li>
+<li>Zachman helps assess whether the required enterprise descriptions are covered.</li>
+<li>C4 provides implementation-oriented software architecture views.</li>
+<li>arc42 captures the system architecture, decisions and risks.</li>
+</ul>
+<h4>Scenario B: Complex microservices or modular business domain</h4>
+<p><strong>Recommended combination: DDD + C4 + arc42 + selected ICONIX techniques</strong></p>
+<ul>
+<li>DDD defines domain and service boundaries.</li>
+<li>C4 illustrates systems, containers and components.</li>
+<li>arc42 documents architectural drivers and decisions.</li>
+<li>ICONIX techniques refine high-risk use cases into interactions and design structures.</li>
+</ul>
+<h4>Scenario C: Rapid requirements-to-design delivery</h4>
+<p><strong>Recommended combination: OOAD + ICONIX + TDD</strong></p>
+<ul>
+<li>Use case modeling establishes behavioral requirements.</li>
+<li>Robustness diagrams clarify interactions and responsibilities.</li>
+<li>Sequence diagrams define important interactions.</li>
+<li>Class diagrams refine the design.</li>
+<li>TDD validates implementation behavior.</li>
+</ul>
+<h4>Scenario D: Product family with multiple implementation platforms</h4>
+<p><strong>Recommended combination: MDA + UML + platform-specific architecture patterns</strong></p>
+<p>Useful where the same business functionality must generate or support multiple implementation platforms with reliable transformation tooling.</p>
+<h4>Scenario E: Feature-oriented program with several delivery teams</h4>
+<p><strong>Recommended combination: FDD + DDD + C4</strong></p>
+<ul>
+<li>FDD organizes feature delivery.</li>
+<li>DDD establishes domain alignment.</li>
+<li>C4 documents the shared architecture.</li>
+</ul>
+<h4>Scenario F: Complex hardware-software or operational system</h4>
+<p><strong>Recommended combination: MBSE + SysML + enterprise architecture</strong></p>
+<p>Useful for logistics automation, autonomous systems, industrial control, embedded platforms and other systems with physical, software and operational constraints.</p>
+<h3 id="6-4-decision-making-checklist">6.4 Decision-making checklist</h3>
+<table>
+<thead>
+<tr>
+  <th>Dimension</th>
+  <th>Questions to ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Domain complexity</td>
+  <td>Are there complex business rules and competing domain models?</td>
+</tr>
+<tr>
+  <td>System complexity</td>
+  <td>Is the solution a simple application or an interconnected system?</td>
+</tr>
+<tr>
+  <td>Delivery speed</td>
+  <td>How frequently must usable functionality be delivered?</td>
+</tr>
+<tr>
+  <td>Team size</td>
+  <td>Is the team small, distributed or enterprise-scale?</td>
+</tr>
+<tr>
+  <td>Regulatory needs</td>
+  <td>Are formal records and auditability required?</td>
+</tr>
+<tr>
+  <td>Architecture risk</td>
+  <td>Are performance, resilience and integration risks significant?</td>
+</tr>
+<tr>
+  <td>Platform diversity</td>
+  <td>Must multiple technology stacks be supported?</td>
+</tr>
+<tr>
+  <td>Change frequency</td>
+  <td>How likely are requirements and implementation details to change?</td>
+</tr>
+<tr>
+  <td>Tool maturity</td>
+  <td>Can the organization maintain the models and automated transformations?</td>
+</tr>
+<tr>
+  <td>Governance</td>
+  <td>Who owns the architecture and who approves deviations?</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3-integrated-methodology-how-to-combine-the-frameworks">3. Integrated methodology: How to combine the frameworks</h2>
+<p>A mature organization should not force one method to solve every engineering problem. Instead, use the appropriate modeling approach at each abstraction layer.</p>
+<h3 id="3-1-reference-architecture-development-lifecycle">3.1 Reference architecture development lifecycle</h3>
+<ol>
+<li><strong>Enterprise and Business Alignment — TOGAF, Zachman and business capability mapping.</strong> Output: Business objectives, scope and transformation requirements.</li>
+<li><strong>Domain Analysis and Requirements — OOAD, DDD, SSADM-inspired process analysis and UML use cases.</strong> Output: Domain model, business processes and requirements.</li>
+<li><strong>Architecture Modeling — C4, UML component models and arc42.</strong> Output: Architecture views, design constraints and ADRs.</li>
+<li><strong>Detailed Design — RDD, ICONIX, sequence diagrams, aggregate modeling and feature design.</strong> Output: Responsibilities, interactions and refined design models.</li>
+<li><strong>Implementation and Delivery — RUP/OpenUP lifecycle practices, FDD, automated testing and incremental delivery.</strong> Output: Tested, integrated and deployable software.</li>
+<li><strong>Verification and Governance — MBSE/SysML where necessary, arc42 updates, architecture compliance and change management.</strong> Output: Verified system, traceability and maintainable architecture record.</li>
+</ol>
+<h3 id="3-2-traceability-chain">3.2 Traceability chain</h3>
+<table>
+<thead>
+<tr>
+  <th>Level</th>
+  <th>Source artifact</th>
+  <th>Derived artifact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Business</td>
+  <td>Business objective</td>
+  <td>Capability map</td>
+</tr>
+<tr>
+  <td>Process</td>
+  <td>Business workflow</td>
+  <td>Use case</td>
+</tr>
+<tr>
+  <td>Domain</td>
+  <td>Domain glossary and event model</td>
+  <td>Entity and aggregate model</td>
+</tr>
+<tr>
+  <td>Architecture</td>
+  <td>Architecture requirements</td>
+  <td>C4 and UML views</td>
+</tr>
+<tr>
+  <td>Design</td>
+  <td>Use cases and interactions</td>
+  <td>Classes, interfaces and contracts</td>
+</tr>
+<tr>
+  <td>Implementation</td>
+  <td>Design and contracts</td>
+  <td>Components and services</td>
+</tr>
+<tr>
+  <td>Verification</td>
+  <td>Quality requirements</td>
+  <td>Test cases and verification results</td>
+</tr>
+<tr>
+  <td>Governance</td>
+  <td>Architecture decisions</td>
+  <td>Compliance evidence and ADR updates</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The central principle:</strong> A model must have an intended audience and a reason to exist. Traceability is more important than maximizing the number of diagrams.</p>
+<hr />
+<h2 id="4-unified-capstone-project">4. Unified capstone project</h2>
+<h3 id="project-title">Project title</h3>
+<p><strong>Enterprise Multi-Vendor E-Commerce, Payments and Logistics Architecture</strong></p>
+<h3 id="capstone-objective">Capstone objective</h3>
+<p>Design an enterprise-grade marketplace platform using a combination of the methodologies and modeling frameworks covered in the course.</p>
+<h3 id="required-stages">Required stages</h3>
+<table>
+<thead>
+<tr>
+  <th>Stage</th>
+  <th>Methodology</th>
+  <th>Submission</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Business and systems analysis</td>
+  <td>Business scope, stakeholders and requirements</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>SSADM / OOAD</td>
+  <td>DFD, domain model and entity structures</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>UML</td>
+  <td>Use case, class, sequence, activity and state diagrams</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>RUP / OpenUP</td>
+  <td>Lifecycle and iteration plan</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>ICONIX</td>
+  <td>Robustness and interaction models</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>RDD</td>
+  <td>CRC cards and responsibility assignments</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>FDD</td>
+  <td>Domain model and feature delivery plan</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>MDA</td>
+  <td>CIM, PIM and PSM</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>DDD</td>
+  <td>Subdomains, bounded contexts and aggregates</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>C4</td>
+  <td>Context, Container, Component and Deployment diagrams</td>
+</tr>
+<tr>
+  <td>11</td>
+  <td>arc42</td>
+  <td>Twelve-section architecture documentation</td>
+</tr>
+<tr>
+  <td>12</td>
+  <td>TOGAF / Zachman</td>
+  <td>Enterprise architecture views and roadmap</td>
+</tr>
+<tr>
+  <td>13</td>
+  <td>MBSE / SysML</td>
+  <td>Logistics subsystem model and requirements traceability</td>
+</tr>
+<tr>
+  <td>14</td>
+  <td>Synthesis</td>
+  <td>Method selection rationale and final architecture defense</td>
+</tr>
+</tbody>
+</table>
+<h3 id="capstone-deliverables">Capstone deliverables</h3>
+<p><strong>Business and requirements</strong></p>
+<ul>
+<li>Business problem statement.</li>
+<li>Stakeholder map.</li>
+<li>Business capability model.</li>
+<li>Functional and non-functional requirements.</li>
+<li>Business glossary.</li>
+</ul>
+<p><strong>Analysis and design</strong></p>
+<ul>
+<li>DFDs and logical data structures.</li>
+<li>Use-case models.</li>
+<li>UML class and interaction diagrams.</li>
+<li>CRC card collection.</li>
+<li>DDD Context Map.</li>
+<li>Aggregate models.</li>
+</ul>
+<p><strong>Architecture</strong></p>
+<ul>
+<li>C4 diagram suite.</li>
+<li>Deployment view.</li>
+<li>Architecture principles.</li>
+<li>Architecture decision records.</li>
+<li>arc42 documentation.</li>
+<li>Target-state architecture.</li>
+</ul>
+<p><strong>Enterprise and systems</strong></p>
+<ul>
+<li>TOGAF architecture roadmap.</li>
+<li>Zachman classification matrix.</li>
+<li>SysML requirements and subsystem models.</li>
+<li>Traceability and verification matrix.</li>
+</ul>
+<p><strong>Governance</strong></p>
+<ul>
+<li>Risk register.</li>
+<li>Architectural assumptions and constraints.</li>
+<li>Methodology selection rationale.</li>
+<li>Design review checklist.</li>
+<li>Implementation and migration roadmap.</li>
+</ul>
+<h3 id="final-architectural-review">Final architectural review</h3>
+<p>The learner must defend the following questions:</p>
+<ol>
+<li>Why were these methodologies selected?</li>
+<li>Which modeling artifacts are authoritative?</li>
+<li>How does the domain model influence system boundaries?</li>
+<li>How are functional and quality requirements traced into design?</li>
+<li>What happens when a design decision conflicts with business requirements?</li>
+<li>How does the architecture evolve when external providers or platform technologies change?</li>
+<li>What must be governed centrally, and what may be owned by individual delivery teams?</li>
+<li>How is architectural integrity verified after implementation?</li>
+</ol>
+<hr />
+<h2 id="5-course-schedule-and-estimated-hours">5. Course schedule and estimated hours</h2>
+<table>
+<thead>
+<tr>
+  <th>Module</th>
+  <th>Topic</th>
+  <th style="text-align:right">Instruction hours</th>
+  <th style="text-align:right">Independent hours</th>
+  <th style="text-align:right">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Modeling Foundations, OOAD, OOMD and UML</td>
+  <td style="text-align:right">16</td>
+  <td style="text-align:right">10</td>
+  <td style="text-align:right">26</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>SSADM, RUP, OpenUP and ICONIX</td>
+  <td style="text-align:right">18</td>
+  <td style="text-align:right">12</td>
+  <td style="text-align:right">30</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>RDD, FDD and MDA</td>
+  <td style="text-align:right">16</td>
+  <td style="text-align:right">12</td>
+  <td style="text-align:right">28</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>C4, DDD and arc42</td>
+  <td style="text-align:right">18</td>
+  <td style="text-align:right">14</td>
+  <td style="text-align:right">32</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>TOGAF, Zachman, MBSE and SysML</td>
+  <td style="text-align:right">20</td>
+  <td style="text-align:right">16</td>
+  <td style="text-align:right">36</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Comparison, Selection and Capstone</td>
+  <td style="text-align:right">12</td>
+  <td style="text-align:right">16</td>
+  <td style="text-align:right">28</td>
+</tr>
+<tr>
+  <td><strong>Total</strong></td>
+  <td></td>
+  <td style="text-align:right"><strong>100</strong></td>
+  <td style="text-align:right"><strong>80</strong></td>
+  <td style="text-align:right"><strong>180</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="recommended-teaching-approach">Recommended teaching approach</h3>
+<table>
+<thead>
+<tr>
+  <th>Learning activity</th>
+  <th style="text-align:right">Allocation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Instructor-led concept and framework sessions</td>
+  <td style="text-align:right">30%</td>
+</tr>
+<tr>
+  <td>Architecture modeling workshops</td>
+  <td style="text-align:right">25%</td>
+</tr>
+<tr>
+  <td>Case-study implementation exercises</td>
+  <td style="text-align:right">20%</td>
+</tr>
+<tr>
+  <td>Comparative discussions and architecture reviews</td>
+  <td style="text-align:right">10%</td>
+</tr>
+<tr>
+  <td>Independent modeling assignments</td>
+  <td style="text-align:right">10%</td>
+</tr>
+<tr>
+  <td>Capstone presentation and defense</td>
+  <td style="text-align:right">5%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="6-evaluation-and-assessment-structure">6. Evaluation and assessment structure</h2>
+<p>The assessment should measure architecture reasoning and the ability to produce useful engineering artifacts, not memorization of terminology.</p>
+<table>
+<thead>
+<tr>
+  <th>Assessment</th>
+  <th style="text-align:right">Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Modeling foundations and UML assignment</td>
+  <td style="text-align:right">10%</td>
+</tr>
+<tr>
+  <td>Methodology comparison dossier</td>
+  <td style="text-align:right">15%</td>
+</tr>
+<tr>
+  <td>RDD/FDD/MDA design assignment</td>
+  <td style="text-align:right">15%</td>
+</tr>
+<tr>
+  <td>DDD/C4/arc42 architecture package</td>
+  <td style="text-align:right">20%</td>
+</tr>
+<tr>
+  <td>TOGAF/Zachman/SysML modeling exercise</td>
+  <td style="text-align:right">15%</td>
+</tr>
+<tr>
+  <td>Capstone architecture project</td>
+  <td style="text-align:right">20%</td>
+</tr>
+<tr>
+  <td>Architecture defense and review</td>
+  <td style="text-align:right">5%</td>
+</tr>
+<tr>
+  <td><strong>Total</strong></td>
+  <td style="text-align:right"><strong>100%</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="assessment-criteria">Assessment criteria</h3>
+<p>A high-quality submission should demonstrate:</p>
+<ul>
+<li>Correctness and consistency of models.</li>
+<li>Clear separation of business and technical concerns.</li>
+<li>Appropriate abstraction level.</li>
+<li>Traceability across engineering artifacts.</li>
+<li>Explicit architecture decisions and trade-offs.</li>
+<li>Awareness of complexity and modeling overhead.</li>
+<li>Clear communication to business and engineering stakeholders.</li>
+<li>Ability to defend methodology and framework selection.</li>
+</ul>
+<hr />
+<h2 id="7-reference-books-standards-and-learning-resources">7. Reference books, standards and learning resources</h2>
+<p>These should form the core reference library for the course.</p>
+<h3 id="software-modeling-and-uml">Software modeling and UML</h3>
+<table>
+<thead>
+<tr>
+  <th>Resource</th>
+  <th>Subject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://www.omg.org/spec/UML/2.5.1/">OMG UML 2.5.1</a></td>
+  <td>Formal UML language specification</td>
+</tr>
+<tr>
+  <td><em>Applying UML and Patterns</em> — Craig Larman</td>
+  <td>Object-oriented analysis and design</td>
+</tr>
+<tr>
+  <td><em>UML Distilled</em> — Martin Fowler</td>
+  <td>Practical UML</td>
+</tr>
+<tr>
+  <td><em>The Unified Modeling Language User Guide</em> — Booch, Rumbaugh and Jacobson</td>
+  <td>Foundational modeling</td>
+</tr>
+</tbody>
+</table>
+<h3 id="classic-methodologies">Classic methodologies</h3>
+<table>
+<thead>
+<tr>
+  <th>Resource</th>
+  <th>Subject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><em>The Unified Software Development Process</em> — Jacobson, Booch and Rumbaugh</td>
+  <td>Unified Process</td>
+</tr>
+<tr>
+  <td><em>The Rational Unified Process: An Introduction</em> — Philippe Kruchten</td>
+  <td>RUP architecture and lifecycle</td>
+</tr>
+<tr>
+  <td>IBM Rational — <em>RUP Best Practices for Software Development Teams</em></td>
+  <td>RUP engineering disciplines</td>
+</tr>
+<tr>
+  <td><em>Use Case Driven Object Modeling with UML</em> — Rosenberg and Stephens</td>
+  <td>ICONIX</td>
+</tr>
+<tr>
+  <td><em>A Practical Guide to Feature-Driven Development</em> — Palmer and Felsing</td>
+  <td>FDD</td>
+</tr>
+<tr>
+  <td><em>Structured Systems Analysis and Design Method: Application and Context</em> — Downs, Clare and Coe</td>
+  <td>SSADM</td>
+</tr>
+</tbody>
+</table>
+<h3 id="object-oriented-and-domain-driven-design">Object-oriented and domain-driven design</h3>
+<table>
+<thead>
+<tr>
+  <th>Resource</th>
+  <th>Subject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><em>Object Design: Roles, Responsibilities, and Collaborations</em> — Wirfs-Brock and McKean</td>
+  <td>RDD</td>
+</tr>
+<tr>
+  <td><em>Domain-Driven Design</em> — Eric Evans</td>
+  <td>DDD strategic design</td>
+</tr>
+<tr>
+  <td><em>Implementing Domain-Driven Design</em> — Vaughn Vernon</td>
+  <td>DDD tactical design</td>
+</tr>
+<tr>
+  <td><a href="https://www.wirfs-brock.com/">Responsibility-Driven Design resources</a></td>
+  <td>CRC and responsibility-oriented modeling</td>
+</tr>
+</tbody>
+</table>
+<h3 id="modern-architecture">Modern architecture</h3>
+<table>
+<thead>
+<tr>
+  <th>Resource</th>
+  <th>Subject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://c4model.com/">C4 Model</a></td>
+  <td>Software architecture visualization</td>
+</tr>
+<tr>
+  <td><a href="https://arc42.org/">arc42</a></td>
+  <td>Architecture documentation</td>
+</tr>
+<tr>
+  <td><em>Software Architecture for Developers</em> — Simon Brown</td>
+  <td>Architecture communication</td>
+</tr>
+<tr>
+  <td><em>Fundamentals of Software Architecture</em> — Mark Richards and Neal Ford</td>
+  <td>Architecture styles and decisions</td>
+</tr>
+<tr>
+  <td><em>Building Evolutionary Architectures</em> — Ford, Parsons and Kua</td>
+  <td>Evolution and fitness functions</td>
+</tr>
+</tbody>
+</table>
+<h3 id="enterprise-and-systems-architecture">Enterprise and systems architecture</h3>
+<table>
+<thead>
+<tr>
+  <th>Resource</th>
+  <th>Subject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://www.opengroup.org/togaf">TOGAF Standard, 10th Edition</a></td>
+  <td>Enterprise architecture</td>
+</tr>
+<tr>
+  <td><a href="https://www.zachman.com/about-the-zachman-framework">Zachman Framework</a></td>
+  <td>Enterprise architecture ontology</td>
+</tr>
+<tr>
+  <td>INCOSE — <em>Systems Engineering Handbook</em></td>
+  <td>Systems lifecycle and MBSE</td>
+</tr>
+<tr>
+  <td><em>A Practical Guide to SysML</em> — Friedenthal, Moore and Steiner</td>
+  <td>Systems modeling</td>
+</tr>
+<tr>
+  <td><a href="https://www.omg.org/sysml/">OMG SysML</a></td>
+  <td>SysML standard and evolution</td>
+</tr>
+</tbody>
+</table>
+<h3 id="model-driven-architecture">Model-driven architecture</h3>
+<table>
+<thead>
+<tr>
+  <th>Resource</th>
+  <th>Subject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://www.omg.org/mda/">OMG MDA</a></td>
+  <td>Model-driven architecture</td>
+</tr>
+<tr>
+  <td><a href="https://www.omg.org/mda/">OMG MDA specifications</a></td>
+  <td>CIM, PIM, PSM and related modeling standards</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="8-final-mastery-map">8. Final mastery map</h2>
+<p>The course can be viewed as six progressive levels of software architecture and engineering capability.</p>
+<ol>
+<li><strong>Modeling Foundations</strong> — OOAD, OOMD, UML, Analysis, Design and Architecture. Understand and represent software problems.</li>
+<li><strong>Lifecycle and Process</strong> — SSADM, RUP, OpenUP and ICONIX. Understand how models fit into a software lifecycle.</li>
+<li><strong>Design Specialization</strong> — RDD, FDD and MDA. Improve responsibility allocation, feature delivery and platform-independent modeling.</li>
+<li><strong>Modern Software Architecture</strong> — C4, DDD and arc42. Design and communicate domain-centric software architectures.</li>
+<li><strong>Enterprise and Systems Architecture</strong> — TOGAF, Zachman, MBSE and SysML. Extend architecture across enterprises and complex systems.</li>
+<li><strong>Architecture Judgment and Synthesis</strong> — Comparison, Selection, Governance and Capstone. Choose, combine and defend the methods that best fit the problem.</li>
+</ol>
+<h2 id="9-what-mastery-should-look-like">9. What mastery should look like</h2>
+<p>A Principal Software Architect who completes this syllabus should be capable of moving confidently across several levels of abstraction:</p>
+<table>
+<thead>
+<tr>
+  <th>Architectural responsibility</th>
+  <th>Expected mastery</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Business problem analysis</td>
+  <td>Translate business objectives into capabilities and requirements</td>
+</tr>
+<tr>
+  <td>Software modeling</td>
+  <td>Model structure, behavior, state and data</td>
+</tr>
+<tr>
+  <td>Object-oriented design</td>
+  <td>Assign responsibilities and maintain domain integrity</td>
+</tr>
+<tr>
+  <td>Application architecture</td>
+  <td>Define boundaries, interfaces and dependencies</td>
+</tr>
+<tr>
+  <td>Domain architecture</td>
+  <td>Design bounded contexts and aggregate boundaries</td>
+</tr>
+<tr>
+  <td>Enterprise architecture</td>
+  <td>Align business, data, application and technology architectures</td>
+</tr>
+<tr>
+  <td>Systems engineering</td>
+  <td>Model complex system requirements and verification relationships</td>
+</tr>
+<tr>
+  <td>Architecture governance</td>
+  <td>Maintain decision traceability and enforce agreed principles</td>
+</tr>
+<tr>
+  <td>Delivery methodology</td>
+  <td>Select and tailor a practical lifecycle</td>
+</tr>
+<tr>
+  <td>Architecture communication</td>
+  <td>Produce clear, consistent and appropriately scoped models</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The central professional outcome:</strong> Move from knowing individual diagrams and methodologies to demonstrating architectural judgment—knowing which model to create, at what level of detail, for which stakeholder, at which stage of the lifecycle, and what engineering decision that model is intended to support.</p>
+<p>A mature architect does not maximize the number of frameworks used. They minimize uncertainty, improve design quality, and establish just enough structure and governance to let teams deliver and evolve reliable systems.</p>
+</main></div>
+<div class="footer">Standalone course syllabus · Designed for browser reading and A4 printing · All content is embedded in this file</div><a class="toplink" href="#top">Back to top ↑</a>
+</body></html>
