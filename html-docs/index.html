@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Docs</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #202124;
+      background: #f7f8fa;
+    }
+
+    body {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem;
+    }
+
+    h1 { margin-bottom: 0.5rem; }
+    p { color: #5f6368; }
+    ul { padding-left: 1.25rem; }
+    li { margin: 0.75rem 0; }
+    a { color: #1558b0; }
+    #status[role="alert"] { color: #b3261e; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>HTML Docs</h1>
+    <p>Files in this directory:</p>
+    <p id="status" role="status" aria-live="polite">Loading files…</p>
+    <ul id="file-list"></ul>
+  </main>
+  <script>
+    const directoryUrl = "https://api.github.com/repos/manojsureshchaudhari/manojsureshchaudhari.github.io/contents/html-docs?ref=main";
+    const status = document.getElementById("status");
+    const fileList = document.getElementById("file-list");
+
+    async function loadFiles() {
+      try {
+        const response = await fetch(directoryUrl, {
+          headers: { Accept: "application/vnd.github+json" }
+        });
+
+        if (!response.ok) {
+          throw new Error(`GitHub returned ${response.status} ${response.statusText}`);
+        }
+
+        const entries = await response.json();
+        if (!Array.isArray(entries)) {
+          throw new Error("GitHub returned an unexpected directory listing.");
+        }
+
+        const files = entries
+          .filter((entry) => entry.type === "file" && entry.name !== "index.html")
+          .sort((a, b) => a.name.localeCompare(b.name));
+
+        fileList.replaceChildren();
+        for (const file of files) {
+          const item = document.createElement("li");
+          const link = document.createElement("a");
+          link.href = encodeURIComponent(file.name);
+          link.textContent = file.name;
+          item.append(link);
+          fileList.append(item);
+        }
+
+        status.textContent = files.length ? `${files.length} files` : "No files found.";
+      } catch (error) {
+        status.setAttribute("role", "alert");
+        status.textContent = `Unable to load files: ${error.message}`;
+      }
+    }
+
+    loadFiles();
+  </script>
+</body>
+</html>
